@@ -1,0 +1,13 @@
+=== STP Gateway Maintenance Log ===
+
+2024-02-20: Increased max_connections to 1000
+2024-03-01: Security audit requested DH group review
+2024-03-10: New DH group "beta" deployed (safe prime)
+2024-03-15: Group "alpha" deprecated. Migration notice sent.
+2024-03-15: NOTE: v1 sessions still use simplified KDF: 
+            key = SHA256(shared_secret || session_id), truncated to 32 bytes
+2024-03-20: Some clients still connecting with v1. Keeping alpha group active for compatibility.
+2024-04-01: TODO - Force all clients to v2 by end of Q2
+2024-04-15: Routine certificate rotation
+2024-05-01: Memory leak in connection handler fixed
+2024-05-10: Performance optimization: connection pooling enabled
