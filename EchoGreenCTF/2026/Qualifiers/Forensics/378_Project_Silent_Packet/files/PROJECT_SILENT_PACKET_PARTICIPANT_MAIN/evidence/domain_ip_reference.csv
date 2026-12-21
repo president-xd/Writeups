@@ -1,0 +1,34 @@
+record_type,indicator,category,status,note
+domain,api.weatherbox.test,weather-api,approved,Corporate allow-list
+domain,cdn.cloudsuite.test,cdn,approved,Corporate allow-list
+domain,docs.cloudsuite.test,saas-productivity,approved,Corporate allow-list
+domain,download.vendorsoft.test,software-update,approved,Corporate allow-list
+domain,files.partnerbox.test,partner-file-exchange,approved,"Legacy partner upload tool, tcp/8443 (contract PX-2291)"
+domain,login.sso-corp.test,identity-provider,approved,Corporate allow-list
+domain,metrics-collector.test,monitoring-vendor,pending-review,"Agent rollout trial, not yet approved by security"
+domain,ocsp.certcheck.test,certificate-status,approved,Corporate allow-list
+domain,repo.pkgmirror.test,package-mirror,approved,Corporate allow-list
+domain,static.fontlib.test,cdn,approved,Corporate allow-list
+domain,static.mirrorcdn-global.test,uncategorized,unreviewed,"Newly observed domain, no reputation data"
+domain,time.ntpsync.test,time-sync,approved,Corporate NTP source
+domain,updates.vendorsoft.test,software-update,approved,Corporate allow-list
+domain,vendorsoft-updates.test,uncategorized,unreviewed,"Registered 11 days ago, no reputation data"
+domain,www.newsfeed.test,news-media,approved,Corporate allow-list
+ip,10.20.0.1,internal-gateway,approved,Default gateway and DHCP server
+ip,10.20.0.10,internal-web,approved,Intranet server
+ip,10.20.0.25,internal-mail,approved,Mail server
+ip,10.20.0.53,internal-dns,approved,Corporate recursive resolver
+ip,192.0.2.144,software-update,approved,Matches allow-listed service
+ip,192.0.2.205,monitoring-vendor,pending-review,Trial vendor ingest
+ip,192.0.2.209,software-update,approved,Matches allow-listed service
+ip,192.0.2.57,certificate-status,approved,Matches allow-listed service
+ip,192.0.2.64,time-sync,approved,Matches allow-listed service
+ip,198.51.100.11,saas-productivity,approved,Matches allow-listed service
+ip,198.51.100.114,cdn,approved,Matches allow-listed service
+ip,198.51.100.206,weather-api,approved,Matches allow-listed service
+ip,198.51.100.21,cdn,approved,Matches allow-listed service
+ip,203.0.113.13,unclassified,unreviewed,"No reverse DNS, no reputation data"
+ip,203.0.113.176,partner-file-exchange,approved,Partner upload endpoint
+ip,203.0.113.206,package-mirror,approved,Matches allow-listed service
+ip,203.0.113.211,news-media,approved,Matches allow-listed service
+ip,203.0.113.9,identity-provider,approved,Matches allow-listed service
