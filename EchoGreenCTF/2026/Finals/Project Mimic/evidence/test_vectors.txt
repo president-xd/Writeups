@@ -1,0 +1,6 @@
+PROJECT MIMIC / ARCHIVED TEST VECTORS
+Input is normalized to twelve bytes, then rendered as a final hexadecimal transform.
+
+input=PUMP-VALVE-007 normalized=PUMPVALVE007 output=E963B1EE0A9086961FE2E7BD
+input=ROTOR-ALPHA-02 normalized=ROTORALPHA02 output=DFBBB117F02E2A795C01B8CE
+input=BETA-SECTOR-19 normalized=BETASECTOR19 output=4FE55863BA7678F7DA9A9E2A
