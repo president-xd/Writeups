@@ -1,0 +1,5 @@
+record_id,source,observation
+V-01,QA console,known nonmatching record retained for regression
+V-02,field test,separator normalization was enabled in build 6.2
+V-03,processor replay,byte order changed after normalization patch
+V-04,archived job,validation passed only after the complete transform chain
