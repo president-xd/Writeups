@@ -1,0 +1,9 @@
+asset_tag,asset_type,location,door_id,assigned_emp_id,status,notes
+WS-1209,Workstation,"Floor 1, Desk 11",MAIN,E8159,ACTIVE,
+WS-1843,Workstation,"Floor 1, Desk 7",MAIN,E4765,ACTIVE,
+WS-3799,Workstation,"Floor 3, Desk 10",MAIN,E8059,ACTIVE,
+WS-4133,Workstation,"Floor 3, Desk 10",MAIN,E7684,ACTIVE,
+WS-4312,Workstation,"Floor 3, Desk 4",MAIN,E8312,ACTIVE,
+WS-5019,Workstation,"Floor 2, Desk 20",MAIN,E1288,ACTIVE,
+WS-5353,Workstation,"Floor 2, Desk 20",MAIN,E6430,ACTIVE,
+WS-6602,Workstation,"Finance Annex, Desk 4",FA-02,E6949,ACTIVE,Shared media-conversion account enabled
