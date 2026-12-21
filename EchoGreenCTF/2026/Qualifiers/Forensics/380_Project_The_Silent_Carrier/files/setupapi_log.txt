@@ -1,0 +1,21 @@
+SYNTHETIC SETUPAPI DEVICE INSTALLATION LOG
+Training simulation. Not a genuine Windows SetupAPI log.
+Timezone: PKT (UTC+05:00)
+
+2026-10-15 08:42:00 PKT >>> [Device Install] USBSTOR\Disk&Ven_SanDisk&Prod_Cruzer_Blade&Rev_1.00\41448
+     Device Description: Cruzer Blade
+     Hardware ID: USBSTOR\Disk&Ven_SanDisk&Prod_Cruzer_Blade&Rev_1.00\41448
+     Serial: Z67815
+     Driver: disk.inf (synthetic reference)
+
+2026-10-18 08:42:00 PKT >>> [Device Install] USBSTOR\Disk&Ven_Kingston&Prod_DataTraveler_3.0&Rev_1.00\H887507&0
+     Device Description: Kingston DataTraveler 3.0
+     Hardware ID: USBSTOR\Disk&Ven_Kingston&Prod_DataTraveler_3.0&Rev_1.00\H887507&0
+     Serial: H887507&0
+     Driver: disk.inf (synthetic reference)
+
+2026-10-20 08:42:00 PKT >>> [Device Install] USBSTOR\Disk&Ven_Generic&Prod_USB_Storage&Rev_2.00\GEN-744039
+     Device Description: USB Storage Device
+     Hardware ID: USBSTOR\Disk&Ven_Generic&Prod_USB_Storage&Rev_2.00\GEN-744039
+     Serial: GEN-102657
+     Driver: disk.inf (synthetic reference)
