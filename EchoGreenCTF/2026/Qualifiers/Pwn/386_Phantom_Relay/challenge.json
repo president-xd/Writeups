@@ -1,0 +1,20 @@
+{
+  "id": 386,
+  "title": "Phantom Relay",
+  "content": "A compromised relay node awaits an authorized session. Start your isolated instance, connect through the BURAQ TCP/WebSocket endpoint, recover the live framing challenge, enter the guest, and submit the runtime-generated flag. The downloadable reference materials contain no valid instance flag.",
+  "category": "Pwn",
+  "hints": [],
+  "score": 400,
+  "type": "DynamicContainer",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/386/attachment",
+    "fileSize": 28693093
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
