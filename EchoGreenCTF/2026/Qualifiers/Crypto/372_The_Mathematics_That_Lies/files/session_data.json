@@ -1,0 +1,17 @@
+{
+  "session_id": "b7e4f2a1-9c3d-4e8f-a2b1-7d6e5f4c3b2a",
+  "timestamp": "2024-07-14T09:23:18Z",
+  "protocol_version": "3.7.1",
+  "cipher_suite": "CUSTOM-RSA-2048-ENHANCED",
+  "handshake": {
+    "client_random": "41c5074424a81a85f8ebd3d031c84ee40a0bfa04365eb635005e7fbd1d534225",
+    "server_random": "1f65c35df7be44493167c9b3e55faaef29907546434299969c67d21e3dc1c526",
+    "session_token": "0x17b65d8cb7925fa06f3771f545f3e189daa3190b9cf1d8ec81492fe0edadf8994e74d7f922d53eebf433cf4f4d35b3ca30c4c8ecf0991aaea",
+    "auth_tag": "0x8a6caec7a7234978929ea1c16649481f9916c289a21c6a4629f36557520ab52cfbd1ed16de8efa4b31eb8f0bdb15f4bed0a63b87babc68bee3e3870ba6c8a946e6a59dcbb518610ff6ad6bd07aa80a4e12294f9779ed7ade226ad33471bc9d18014ad3d7fca19a9e4a63c7d554698d39"
+  },
+  "extensions": {
+    "compression": "none",
+    "max_fragment_length": 16384,
+    "heartbeat_mode": "peer_allowed"
+  }
+}
