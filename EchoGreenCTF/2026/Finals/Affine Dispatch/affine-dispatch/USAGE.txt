@@ -1,0 +1,2 @@
+Run with CPython 3.12: python machine.pyc YOUR_TICKET
+Recover the one accepted TAS ticket from the executable and target data.
