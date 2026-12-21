@@ -1,0 +1,5 @@
+SYNTHETIC DELETED-FILE METADATA (not a genuine $Recycle.Bin acquisition)
+OriginalPath=C:\Confidential\Meridian_Research_Proposal.docx
+Filename=Meridian_Research_Proposal.docx
+DeletedAt=2026-10-18 09:00:00 PKT
+Metadata format: simplified training record.
