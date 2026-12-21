@@ -1,0 +1,7 @@
+SYNTHETIC INCIDENT REPORT
+A confidential research file is believed to have been copied to removable media.
+All records in this package are simulated for training and are not genuine acquisitions.
+Workstation: WS-640
+Evidence timezone: PKT (UTC+05:00)
+Investigators should correlate device records, mount history, shortcut targets, file activity, and sessions.
+One approved device and one unrelated device are included as decoys.
