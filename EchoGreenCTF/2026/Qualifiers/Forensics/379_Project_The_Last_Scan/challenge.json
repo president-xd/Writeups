@@ -1,0 +1,20 @@
+{
+  "id": 379,
+  "title": "Project The Last Scan",
+  "content": "Analyze the document, QR, and scan evidence and submit the final attribution flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 1000,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/379/attachment",
+    "fileSize": 27946
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
