@@ -1,0 +1,2 @@
+ticket_id,opened_utc,closed_utc,asset_tag,technician_emp_id,summary
+TCK-51712,2026-04-13T06:07:35Z,2026-04-13T07:40:35Z,WS-6602,E3978,Audio driver update; enable shared media-conversion account
