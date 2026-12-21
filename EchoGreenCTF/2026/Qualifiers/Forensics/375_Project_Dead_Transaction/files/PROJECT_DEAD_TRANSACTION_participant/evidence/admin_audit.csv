@@ -1,0 +1,40 @@
+timestamp_utc,session_id,account,operation,target,txn_ref,rowid,ticket,detail,result
+2026-03-02T02:00:07Z,BATCH-20260302,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-03T02:00:07Z,BATCH-20260303,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-04T02:00:07Z,BATCH-20260304,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-05T02:00:07Z,BATCH-20260305,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-06T02:00:07Z,BATCH-20260306,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-06T11:14:08Z,SESS-632A,svc_dbconsole,CONSOLE_OPEN,console,,,,user=tbaig src=10.20.4.34,DENIED
+2026-03-07T02:00:07Z,BATCH-20260307,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-08T02:00:07Z,BATCH-20260308,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-09T02:00:07Z,BATCH-20260309,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-10T02:00:07Z,BATCH-20260310,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-10T10:05:09Z,SESS-94E2,svc_dbconsole,CONSOLE_OPEN,console,,,CHG-4380,user=rjaved src=10.20.4.35,OK
+2026-03-10T10:07:09Z,SESS-94E2,svc_dbconsole,UPDATE_ROW,transactions,TXN-20260309-1347,2997,CHG-4380,field=memo,OK
+2026-03-10T11:10:45Z,SESS-74B4,svc_dbconsole,CONSOLE_OPEN,console,,,CHG-4388,user=rjaved src=10.20.4.35,OK
+2026-03-10T11:12:45Z,SESS-74B4,svc_dbconsole,UPDATE_ROW,transactions,TXN-20260309-1343,2993,CHG-4388,field=memo,OK
+2026-03-10T12:24:26Z,SESS-6670,svc_dbconsole,CONSOLE_OPEN,console,,,CHG-4391,user=rjaved src=10.20.4.35,OK
+2026-03-10T12:26:26Z,SESS-6670,svc_dbconsole,UPDATE_ROW,transactions,TXN-20260309-1392,3042,CHG-4391,field=memo,OK
+2026-03-11T02:00:07Z,BATCH-20260311,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-11T15:05:16Z,SESS-ED8B,mkhalid,CREATE_TEST_DATA,transactions,TST-0001,4200,CHG-4467,QA fixture row,OK
+2026-03-11T15:08:27Z,SESS-ED8B,mkhalid,CREATE_TEST_DATA,transactions,TST-0002,4204,CHG-4467,QA fixture row,OK
+2026-03-11T15:11:08Z,SESS-ED8B,mkhalid,CREATE_TEST_DATA,transactions,TST-0003,4211,CHG-4467,QA fixture row,OK
+2026-03-12T02:00:07Z,BATCH-20260312,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-13T01:00:18Z,BATCH-20260313,svc_batch,BACKUP_SNAPSHOT,database,,,,target=database_backup.db mode=file_copy_after_checkpoint,OK
+2026-03-13T02:00:07Z,BATCH-20260313,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-14T02:00:07Z,BATCH-20260314,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-14T02:03:19Z,SESS-98A2,svc_dbconsole,CONSOLE_OPEN,console,,,,user=rjaved src=172.16.8.72,OK
+2026-03-14T02:05:30Z,SESS-763F,mkhalid,DBA_SHELL_OPEN,console,,,CHG-4471,maintenance window 02:00-02:30 src=10.20.1.16,OK
+2026-03-14T02:07:01Z,SESS-763F,mkhalid,DELETE_TEST_DATA,transactions,TST-0001,4200,CHG-4471,cleanup of QA fixture rows,OK
+2026-03-14T02:07:02Z,SESS-763F,mkhalid,DELETE_TEST_DATA,transactions,TST-0002,4204,CHG-4471,cleanup of QA fixture rows,OK
+2026-03-14T02:07:05Z,SESS-763F,mkhalid,DELETE_TEST_DATA,transactions,TST-0003,4211,CHG-4471,cleanup of QA fixture rows,OK
+2026-03-14T02:11:11Z,SESS-98A2,svc_dbconsole,DELETE_ROW,transactions,,5371,,console row delete,OK
+2026-03-14T02:11:50Z,SESS-98A2,svc_dbconsole,DELETE_ROW,transactions,,5372,,console row delete,OK
+2026-03-14T02:12:34Z,SESS-98A2,svc_dbconsole,DELETE_ROW,transactions,,5373,,console row delete,OK
+2026-03-14T02:14:54Z,SESS-763F,mkhalid,INTEGRITY_CHECK,database,,,CHG-4471,PRAGMA integrity_check,ok
+2026-03-14T02:16:36Z,SESS-763F,mkhalid,WAL_CHECKPOINT,database,,,CHG-4471,PRAGMA wal_checkpoint(TRUNCATE),OK
+2026-03-14T02:17:51Z,SESS-98A2,svc_dbconsole,UPDATE_ROW,transactions,TXN-20260312-1541,4843,,field=memo,OK
+2026-03-14T02:19:13Z,SESS-98A2,svc_dbconsole,UPDATE_ROW,transactions,TXN-20260312-1541,4843,,field=amount_cents,OK
+2026-03-14T04:00:05Z,BATCH-20260314,svc_batch,RECONCILE_JOB,transactions,,,,3 rows annotated,OK
+2026-03-15T02:00:07Z,BATCH-20260315,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
+2026-03-16T02:00:07Z,BATCH-20260316,svc_batch,NIGHTLY_SETTLEMENT,transactions,,,,recurring settlements inserted,OK
