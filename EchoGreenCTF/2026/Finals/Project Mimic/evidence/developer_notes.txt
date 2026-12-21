@@ -1,0 +1,5 @@
+PROJECT MIMIC — PARTIAL ENGINEERING NOTES
+
+Build 6.2 accepts case-insensitive records and ignores field separators. The byte remap is reversible; do not apply the rolling stage before the position stage. A small set of test vectors was exported before the source tree was deleted.
+
+No cryptographic library was linked. Validation is local and deterministic.
