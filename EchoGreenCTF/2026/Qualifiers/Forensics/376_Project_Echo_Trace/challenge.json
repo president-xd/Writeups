@@ -1,0 +1,20 @@
+{
+  "id": 376,
+  "title": "Project Echo Trace",
+  "content": "Complete the synthetic evidence investigation and submit the final attribution flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 704,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/376/attachment",
+    "fileSize": 2850155
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
