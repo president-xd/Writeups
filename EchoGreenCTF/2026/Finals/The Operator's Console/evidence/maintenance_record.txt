@@ -1,0 +1,4 @@
+FACILITY MAINTENANCE RECORD / COPY 4B
+The intake sensor was checked before the relay bank during the last approved service visit. A volatile reset was requested after the facility status had been recorded. The operator reviewed command history at the end of the visit.
+
+The recovered log is incomplete. Timestamps are local controller time and may be offset by up to two seconds.
