@@ -1,0 +1,20 @@
+{
+  "id": 380,
+  "title": "Project The Silent Carrier",
+  "content": "Analyze the synthetic USB evidence and submit the final timeline flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 1000,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/380/attachment",
+    "fileSize": 4272
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
