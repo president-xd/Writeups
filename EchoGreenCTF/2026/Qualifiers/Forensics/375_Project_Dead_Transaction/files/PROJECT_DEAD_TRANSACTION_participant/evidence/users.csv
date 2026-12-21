@@ -1,0 +1,9 @@
+account_id,username,full_name,role,department,db_privilege
+UID-1001,mkhalid,Maaz Khalid,database_administrator,IT Operations,db_admin
+UID-1002,snawaz,Sana Nawaz,finance_manager,Finance,app_approver
+UID-1003,ifarooq,Imran Farooq,payments_analyst,Payments,app_user
+UID-1004,rjaved,Rizwan Javed,payments_analyst,Payments,console_proxy_corrections_only
+UID-1005,tbaig,Tariq Baig,payments_clerk,Payments,app_user
+UID-1006,aqureshi,Ayesha Qureshi,internal_auditor,Internal Audit,read_only
+SVC-2001,svc_batch,Nightly Settlement Batch,service_account,Automation,app_service
+SVC-2002,svc_dbconsole,Admin Console Proxy,service_account,Automation,console_proxy
