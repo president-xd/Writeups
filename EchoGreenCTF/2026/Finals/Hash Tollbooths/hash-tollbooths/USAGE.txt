@@ -1,0 +1,1 @@
+Run the supplied native verifier with the candidate ticket as its single argument. The executable format matches the generator host.
