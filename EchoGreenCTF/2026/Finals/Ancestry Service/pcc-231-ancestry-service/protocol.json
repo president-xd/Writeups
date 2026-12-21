@@ -1,0 +1,33 @@
+{
+  "name": "Ancestry Service",
+  "objective": "A restoration authority migrates document capabilities across revisions. Reconstruct the authorization graph and obtain the sealed original from its successor service.",
+  "transport": "HTTP JSON; all actions POST unless specified GET",
+  "endpoints": {
+    "GET /revisions": "Revision graph and migration protocol",
+    "POST /grant": {
+      "revision": "public-17"
+    },
+    "POST /migrate": {
+      "grant": "token",
+      "edge": "edge ID",
+      "successor": "revision ID"
+    },
+    "POST /audit": {
+      "grant": "token"
+    },
+    "POST /review": {
+      "grant": "token",
+      "digest": "audit digest"
+    },
+    "POST /recover": {
+      "review": "token",
+      "resource": "object ID"
+    }
+  },
+  "limits": {
+    "request_bytes": 262144,
+    "concurrent_connections": 24,
+    "socket_timeout_seconds": 8
+  },
+  "model": "Bounded versioned capability graph and document recovery service"
+}
