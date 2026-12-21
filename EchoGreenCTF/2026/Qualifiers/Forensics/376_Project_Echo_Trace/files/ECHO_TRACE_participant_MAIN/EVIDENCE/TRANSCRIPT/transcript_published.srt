@@ -1,0 +1,36 @@
+1
+00:00:00,400 --> 00:00:02,901
+A: Thanks for coming in on short notice
+
+2
+00:00:03,625 --> 00:00:06,094
+B: Did the board see the Cinder numbers
+
+3
+00:00:06,676 --> 00:00:09,250
+A: Not yet the audit committee meets Friday
+
+4
+00:00:09,807 --> 00:00:12,399
+B: So what do we do with the transfer
+
+5
+00:00:12,961 --> 00:00:16,504
+A: We do move the funds through Cinder before the audit
+
+6
+00:00:17,072 --> 00:00:19,993
+A: Keep it quiet until the committee signs off
+
+7
+00:00:20,581 --> 00:00:21,781
+A: Approve it tonight
+
+8
+00:00:22,467 --> 00:00:25,467
+B: That is a lot of exposure for one quarter
+
+9
+00:00:27,455 --> 00:00:29,606
+B: Understood I will hold the paperwork
+
