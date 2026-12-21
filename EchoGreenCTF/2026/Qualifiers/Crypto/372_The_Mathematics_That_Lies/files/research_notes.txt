@@ -1,0 +1,71 @@
+RESEARCH NOTES — Project Architect
+====================================
+Classification: INTERNAL — DO NOT DISTRIBUTE
+
+Date: 2024-07-13
+Author: Dr. K. Mersenne
+
+## Cryptographic Design Considerations
+
+Our custom RSA implementation uses a novel prime generation strategy to ensure
+structural properties that aid in performance optimization. The primes are not
+randomly sampled from the full space but are instead derived from a polynomial
+evaluation over a carefully chosen algebraic base.
+
+### Key Observations
+
+1. The modular arithmetic performance improves by ~15% when primes are
+   generated using our structured approach vs. random prime generation.
+
+2. The ECDH component uses standard NIST P-256 for the key agreement phase.
+   This is unrelated to the RSA parameter generation and serves only as
+   a secondary authentication layer.
+
+3. We considered using lattice-based approaches (NTRU, Kyber) for the
+   post-quantum transition but decided the RSA-based system provides
+   sufficient security for the current threat model.
+
+4. Session tokens are derived from internal state parameters. IMPORTANT:
+   the sum and product of the generation seeds are present in the session
+   handshake metadata. This should be rotated in production but is acceptable
+   for the development environment.
+
+5. The heartbeat extension is enabled for connection monitoring. The payload
+   is fixed-size (16 bytes) and contains no sensitive data.
+
+6. The structured prime generation relies on a quadratic polynomial evaluated
+   at seed points. The basis prime B serves as the leading coefficient.
+   Each prime p_i = next_prime(B * s_i^2 + s_i + 1) for seed s_i.
+
+7. SECURITY REVIEW PENDING: The session metadata export routine includes
+   raw algebraic values. This should be reviewed before deployment to
+   production infrastructure.
+
+8. We use SHA-256 for all hashing operations. The hash is applied during
+   key derivation and certificate fingerprinting, but NOT during RSA
+   encryption itself (textbook RSA).
+
+9. The basis prime B is stored in the system configuration XML under the
+   PrimeBasis tag. It is relatively small (128 bits) compared to the
+   generated primes (~1024 bits each).
+
+10. Memory management: all sensitive values are stored in locked pages
+    and zeroed on deallocation. The diagnostic logs may contain metadata
+    about the generation process but NOT the raw prime values.
+
+### TODO
+- [ ] Implement OAEP padding (currently textbook RSA)
+- [ ] Add key rotation mechanism
+- [ ] Review session metadata for information leakage
+- [ ] Consider increasing basis prime to 256 bits
+- [ ] Benchmark against standard RSA-2048 implementation
+
+### References
+- Coppersmith, D. "Small Solutions to Polynomial Equations" (1997)
+- Boneh, D. "Twenty Years of Attacks on the RSA Cryptosystem" (1999)
+- Lenstra, A.K. "Factoring with Two Large Primes" (1990)
+- Rivest, R., Shamir, A., Adleman, L. "A Method for Obtaining Digital
+  Signatures and Public-Key Cryptosystems" (1978)
+
+---
+END OF NOTES
