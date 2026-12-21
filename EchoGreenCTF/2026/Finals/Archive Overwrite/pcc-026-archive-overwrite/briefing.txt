@@ -1,0 +1,7 @@
+Archive Overwrite
+
+An upload service extracts ZIP entries into a virtual workspace beside its authorization configuration.
+
+POST /upload JSON archive containing base64 ZIP bytes. GET /workspace. The workspace root is /uploads and config is /config/access.json.
+
+Connect to the instance URL supplied by the organizer. Recover its PCC{...} receipt.
