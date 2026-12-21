@@ -1,0 +1,12 @@
+asset_tag,hostname,type,mac_address,last_known_ip,cmdb_last_sync,assigned_user,department,os
+AT-22022,RSC-WKS-014,workstation,f4:39:09:2a:d9:a3,10.20.1.162,2026-01-31,Noor Hashmi,IT Support,Windows 11 Pro
+AT-98861,RSC-WKS-019,workstation,3c:52:82:67:6c:c1,10.20.1.182,2026-01-25,Usman Malik,Finance,Windows 11 Pro
+AT-75914,RSC-WKS-054,workstation,00:50:b6:1b:44:cf,10.20.1.132,2026-01-20,Tariq Javed,Materials R&D,Windows 11 Pro
+AT-39704,RSC-WKS-056,workstation,00:14:22:b5:11:37,10.20.1.108,2026-01-19,Maha Qureshi,Analytical Chemistry,Windows 11 Pro
+AT-90573,RSC-WKS-060,workstation,3c:52:82:33:40:e0,10.20.1.113,2026-01-20,Hira Rauf,Finance,Windows 11 Pro
+AT-44145,RSC-WKS-066,workstation,3c:52:82:a6:78:6f,10.20.1.133,2026-02-04,Kamran Khalid,IT Support,Windows 11 Pro
+AT-15359,RSC-WKS-070,workstation,98:90:96:84:6e:c7,10.20.1.199,2026-01-29,Zara Rizvi,Regulatory Affairs,Windows 11 Pro
+SRV-0001,RSC-GW-01,server,00:1b:21:3a:00:01,10.20.0.1,2026-02-05,IT Operations,IT Support,Linux
+SRV-0002,RSC-DNS-01,server,00:1b:21:3a:00:53,10.20.0.53,2026-02-05,IT Operations,IT Support,Linux
+SRV-0003,RSC-WEB-01,server,00:1b:21:3a:00:10,10.20.0.10,2026-02-05,IT Operations,IT Support,Linux
+SRV-0004,RSC-MAIL-01,server,00:1b:21:3a:00:25,10.20.0.25,2026-02-05,IT Operations,IT Support,Linux
