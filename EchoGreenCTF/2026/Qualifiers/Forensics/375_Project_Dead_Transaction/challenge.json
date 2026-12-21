@@ -1,0 +1,20 @@
+{
+  "id": 375,
+  "title": "Project Dead Transaction",
+  "content": "Complete the synthetic SQLite investigation and submit the final reconstruction flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 333,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/375/attachment",
+    "fileSize": 471268
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
