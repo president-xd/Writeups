@@ -1,0 +1,24 @@
+SYNTHETIC USBSTOR REGISTRY REPRESENTATION
+Training artefact only. Not exported from a genuine Windows registry hive.
+Evidence timezone: PKT (UTC+05:00)
+
+[USBSTOR\Disk&Ven_Kingston&Prod_DataTraveler_3.0&Rev_1.00\H887507&0]
+Manufacturer=Kingston
+Product=Kingston DataTraveler 3.0
+SerialNumber=H887507&0
+DeviceInstance=USBSTOR\Disk&Ven_Kingston&Prod_DataTraveler_3.0&Rev_1.00\H887507&0
+FirstObserved=2026-10-18 08:42:00 PKT
+
+[USBSTOR\Disk&Ven_SanDisk&Prod_Cruzer_Blade&Rev_1.00\41448]
+Manufacturer=SanDisk
+Product=Cruzer Blade
+SerialNumber=Z67815
+DeviceInstance=USBSTOR\Disk&Ven_SanDisk&Prod_Cruzer_Blade&Rev_1.00\41448
+FirstObserved=2026-10-15 08:42:00 PKT
+
+[USBSTOR\Disk&Ven_Generic&Prod_USB_Storage&Rev_2.00\GEN-744039]
+Manufacturer=Generic
+Product=USB Storage Device
+SerialNumber=GEN-102657
+DeviceInstance=USBSTOR\Disk&Ven_Generic&Prod_USB_Storage&Rev_2.00\GEN-744039
+FirstObserved=2026-10-20 08:42:00 PKT
