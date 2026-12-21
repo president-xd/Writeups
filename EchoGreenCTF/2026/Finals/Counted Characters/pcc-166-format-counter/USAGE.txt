@@ -1,0 +1,1 @@
+Memory-safe teaching fixture. Read model.py and POST a JSON request to the provided HTTP instance. This models logical fields and never accesses native process memory.
