@@ -1,0 +1,7 @@
+Decimal Loopback
+
+A URL previewer blocks familiar loopback spellings. Its resolver accepts other IPv4 representations. The private target is modeled inside this instance.
+
+POST /preview-url JSON url. The internal endpoint is http://127.0.0.1/internal. No external network calls are made.
+
+Connect to the instance URL supplied by the organizer. Recover its PCC{...} receipt.
