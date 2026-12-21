@@ -1,0 +1,9 @@
+SYNTHETIC EVIDENCE NOTICE
+=========================
+PROJECT SILENT PACKET - instance MAIN
+
+All files in this evidence set were produced by a deterministic generator for a training exercise.
+They are NOT a genuine network acquisition. The capture was not taken from a real network; hosts, users,
+domains, addresses and documents are fictional. Domains use the reserved .test TLD; public IPv4 addresses
+come from RFC 5737 documentation ranges. The PCAPNG section header and interface description carry the same
+statement.
