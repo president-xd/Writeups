@@ -1,0 +1,37 @@
+TOOL GUIDE - PROJECT DEAD TRANSACTION   (all data is SYNTHETIC training material)
+================================================================================
+
+Useful tools (all optional - use whatever you like)
+  sqlite3         command line shell:      sqlite3 -header -column file.db "SELECT ..."
+  strings / grep  text search in binary files:   strings -a transactions.db | grep TXN-
+  xxd             hex dump with offsets:         xxd -s 4096 -l 256 transactions.db
+  sha256sum       hash evidence before touching it
+  python3         standard library only (sqlite3 module, struct, re, csv)
+
+Always work on COPIES
+  Opening a WAL-mode database normally can checkpoint the WAL into the main file and delete
+  the -wal file when the last connection closes. Make two working copies:
+    work/     transactions.db, transactions.db-wal, transactions.db-shm, database_backup.db
+              -> inspect with tools that do not open the database through SQLite
+                 (helper script, strings, xxd) or with  sqlite3 'file:transactions.db?immutable=1'
+    current/  the same three transactions.db* files together
+              -> run normal SQL here; SQLite applies the WAL, so you see the CURRENT state.
+
+The bundled helper (tools/sqlite_forensic_helper.py) never uses SQLite to open files:
+  python3 tools/sqlite_forensic_helper.py info  transactions.db
+  python3 tools/sqlite_forensic_helper.py wal   transactions.db-wal
+  python3 tools/sqlite_forensic_helper.py rows  transactions.db-wal --grep TXN-2026
+  python3 tools/sqlite_forensic_helper.py carve transactions.db --regex 'TXN-[0-9]{8}-[0-9]{4}'
+
+  info   header facts (page size, WAL flag, freelist)
+  wal    WAL header + every frame (page number, commit marker, checksum validity)
+  rows   decodes table rows stored in database pages OR WAL frames (one line per row version)
+  carve  prints text found in UNALLOCATED space of leaf pages (data SQLite no longer references)
+
+Hints about SQLite
+  * A WAL frame is a full copy of one database page. Several frames can hold different
+    versions of the same page; the last committed frame wins.
+  * Deleting a row removes its cell pointer, but the bytes can remain inside the page
+    until something overwrites them. Stale copies of rows that still exist can also be
+    left behind by page splits and updates - recovered text is a LEAD, not proof.
+  * The -shm file is only an index over the WAL. It holds no transaction content.
