@@ -1,0 +1,20 @@
+{
+  "id": 372,
+  "title": "The Mathematics That Lies",
+  "content": "Recover the message from the supplied cryptographic artifacts.",
+  "category": "Crypto",
+  "hints": [],
+  "score": 385,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/372/attachment",
+    "fileSize": 6128
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
