@@ -1,0 +1,34 @@
+{
+  "server_name": "stp-gateway-prod-01",
+  "listen_port": 8443,
+  "max_connections": 1000,
+  "supported_versions": [
+    "1",
+    "2"
+  ],
+  "dh_groups": {
+    "alpha": {
+      "p": "0xd656901c4cccb9cb94a21824cce053dcfbd0785ab553f863d544e23aa6ff90fef38b633e3e3192c4460d8fc82361658a14769d437b08fab44dde899a65b6d64b",
+      "g": "0x02",
+      "deprecated": true,
+      "deprecation_date": "2024-03-15"
+    },
+    "beta": {
+      "p": "0xe1f04e603d7604a9c036637b6c2af8667554493161c098d4a31052eb9abcb2be6c680d05af95f0ab20a3ae686e9c9ff96d7cdc4d667551ac85e1a7e6377eca87",
+      "g": "0x02",
+      "deprecated": false
+    }
+  },
+  "encryption": {
+    "algorithm": "AES-256-CBC",
+    "mac": "HMAC-SHA256"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "/var/log/stp/gateway.log"
+  },
+  "tls": {
+    "cert": "/etc/stp/server.crt",
+    "key": "/etc/stp/server.key"
+  }
+}
