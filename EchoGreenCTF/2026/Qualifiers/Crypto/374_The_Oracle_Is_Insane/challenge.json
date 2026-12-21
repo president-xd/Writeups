@@ -1,0 +1,20 @@
+{
+  "id": 374,
+  "title": "The Oracle Is Insane",
+  "content": "Reverse the local encryption oracle and recover the hidden flag.",
+  "category": "Crypto",
+  "hints": [],
+  "score": 351,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/374/attachment",
+    "fileSize": 3342
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
