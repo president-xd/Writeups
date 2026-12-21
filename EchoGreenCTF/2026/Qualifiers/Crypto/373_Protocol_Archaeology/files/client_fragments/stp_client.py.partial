@@ -1,0 +1,47 @@
+# STP Client Library v2.1 (partial recovery)
+# WARNING: Decompiled and incomplete
+
+import struct
+
+STP_VERSION = 2
+DEFAULT_GROUP = "beta"
+
+class STPSession:
+    def __init__(self, session_id, version=STP_VERSION):
+        self.session_id = session_id
+        self.version = version
+        self.state = "INIT"
+
+    def parse_hello(self, data):
+        version = struct.unpack('!B', data[0:1])[0]
+        if version not in (1, 2):
+            raise ValueError(f"Unsupported version: {version}")
+        self.version = version
+        self.state = "HELLO_RECV"
+        # ...
+
+    def build_keyex(self, dh_params, private_key):
+        pub = pow(dh_params['g'], private_key, dh_params['p'])
+        return format(pub, 'x')
+
+    def _derive_session_key(self, shared_secret):
+        # Version-specific key derivation
+        if self.version == 2:
+            return self._hkdf_derive(shared_secret)
+        else:
+            # Legacy path - see maintenance notes
+            pass  # [REDACTED]
+
+    def _hkdf_derive(self, shared_secret):
+        import hmac, hashlib
+        ss_bytes = shared_secret.to_bytes(
+            (shared_secret.bit_length() + 7) // 8, 'big')
+        salt = self.session_id.encode('ascii')
+        info = b"STPv2-session-key"
+        prk = hmac.new(salt, ss_bytes, hashlib.sha256).digest()
+        t = hmac.new(prk, info + b'\x01', hashlib.sha256).digest()
+        return t[:32]
+
+# [TRUNCATED - encryption routines not recovered]
+# [TRUNCATED - message framing not recovered]
+# [TRUNCATED - MAC verification not recovered]
