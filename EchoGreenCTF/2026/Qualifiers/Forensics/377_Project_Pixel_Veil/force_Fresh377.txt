@@ -1,0 +1,6 @@
+TAS{PV-75865_ARCH-77085}
+TAS{ARCH-77085_TX-778636}
+TAS{TX-778636_vault-gw.research.example}
+TAS{analyst-sana-2951_TX-778636}
+TAS{analyst-sana-2951_TX-778636_vault-gw.research.example}
+TAS{analyst-sana-2951_TX-778636_sftp://vault-gw.research.example/drop-a/TX-778636}
