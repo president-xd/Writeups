@@ -1,0 +1,1 @@
+Submit five flags in order: (1) incident JPEG/account from metadata and ledger correlation; (2) PNG pixel-LSB message case/archive identifiers; (3) appended receipt archive/batch references; (4) audio batch and matching destination; (5) responsible account and complete transfer reconstruction. Format TAS{...}. The complete solution is not included.
