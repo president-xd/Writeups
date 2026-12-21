@@ -1,0 +1,20 @@
+{
+  "id": 373,
+  "title": "Protocol Archaeology",
+  "content": "Analyze the captured custom protocol and recover the protected message.",
+  "category": "Crypto",
+  "hints": [],
+  "score": 429,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/373/attachment",
+    "fileSize": 21066
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
