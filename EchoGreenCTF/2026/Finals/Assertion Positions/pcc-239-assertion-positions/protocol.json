@@ -1,0 +1,25 @@
+{
+  "name": "Assertion Positions",
+  "objective": "An archive receives XML assertions from a signer and passes them through a namespaced entitlement adapter. Determine which element each consumer actually authenticates.",
+  "transport": "HTTP JSON; all actions POST unless specified GET",
+  "endpoints": {
+    "GET /schema": "XML vocabulary and serialization rules",
+    "POST /assertion": {},
+    "POST /verify": {
+      "xml": "XML envelope"
+    },
+    "POST /entitle": {
+      "identity": "token",
+      "xml": "entitlement XML"
+    },
+    "POST /recover": {
+      "entitlement": "token"
+    }
+  },
+  "limits": {
+    "request_bytes": 262144,
+    "concurrent_connections": 24,
+    "socket_timeout_seconds": 8
+  },
+  "model": "Bounded HMAC/XML reference and namespace model; explicitly not full XMLDSig"
+}
