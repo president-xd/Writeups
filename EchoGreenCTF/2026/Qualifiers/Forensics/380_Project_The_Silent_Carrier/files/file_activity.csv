@@ -1,0 +1,4 @@
+timestamp,activity,filename,source_path,destination_path,size_bytes,user,device_serial,session_ref
+2026-10-18 08:59:00 PKT,OPEN,Meridian_Research_Proposal.docx,E:\Research\Meridian_Research_Proposal.docx,,48321,sana.m,H887507&0,S-104
+2026-10-18 09:03:00 PKT,COPY,Meridian_Research_Proposal.docx,C:\Confidential\Meridian_Research_Proposal.docx,E:\Research\Meridian_Research_Proposal.docx,48321,sana.m,H887507&0,S-104
+2026-10-18 09:05:00 PKT,COPY,meeting_agenda.txt,C:\Shared\meeting_agenda.txt,E:\Shared\meeting_agenda.txt,1290,omar.q,H887507&0,S-105
