@@ -1,0 +1,71 @@
+[2024-07-14 09:22:30.001] INFO  CryptoEngine v3.7.1 initializing...
+[2024-07-14 09:22:30.015] INFO  Loading hardware RNG entropy pool
+[2024-07-14 09:22:30.023] DEBUG Entropy pool size: 4096 bytes
+[2024-07-14 09:22:30.024] DEBUG Entropy quality check: PASSED (chi-squared: 0.47)
+[2024-07-14 09:22:30.100] INFO  TLS handshake module loaded
+[2024-07-14 09:22:30.102] DEBUG TLS version: 1.3
+[2024-07-14 09:22:30.103] DEBUG Cipher suites: TLS_AES_256_GCM_SHA384, TLS_CHACHA20_POLY1305_SHA256
+[2024-07-14 09:22:30.200] INFO  ECDH module initialized
+[2024-07-14 09:22:30.201] DEBUG ECDH curve: P-256 (secp256r1)
+[2024-07-14 09:22:30.202] DEBUG ECDH key generation time: 2.3ms
+[2024-07-14 09:22:30.300] INFO  Certificate chain validation: OK
+[2024-07-14 09:22:30.301] DEBUG Root CA: DigiCert Global Root G2
+[2024-07-14 09:22:30.302] DEBUG Intermediate: DigiCert SHA2 Extended Validation Server CA
+[2024-07-14 09:22:30.400] INFO  Network interface binding: 0.0.0.0:8443
+[2024-07-14 09:22:30.401] DEBUG Socket buffer size: 65536 bytes
+[2024-07-14 09:22:30.402] DEBUG TCP keepalive: enabled (interval=60s)
+[2024-07-14 09:22:30.500] INFO  Heartbeat module loaded
+[2024-07-14 09:22:30.501] DEBUG Heartbeat interval: 30s
+[2024-07-14 09:22:30.502] DEBUG Heartbeat payload size: 16 bytes
+[2024-07-14 09:22:30.503] DEBUG Heartbeat mode: peer_allowed
+[2024-07-14 09:22:31.000] INFO  Session manager initialized
+[2024-07-14 09:22:31.001] DEBUG Max concurrent sessions: 1024
+[2024-07-14 09:22:31.002] DEBUG Session timeout: 3600s
+[2024-07-14 09:22:31.100] INFO  Loading RSA key generation module
+[2024-07-14 09:22:31.101] DEBUG RSA key size: 2048 bits
+[2024-07-14 09:22:31.200] INFO  OCSP stapling: enabled
+[2024-07-14 09:22:31.201] DEBUG OCSP responder: http://ocsp.digicert.com
+[2024-07-14 09:22:31.300] INFO  Certificate transparency: enabled
+[2024-07-14 09:22:31.301] DEBUG CT log servers: 3 configured
+[2024-07-14 09:22:32.000] INFO  Memory pool allocated: 128MB
+[2024-07-14 09:22:32.001] DEBUG Page size: 4096 bytes
+[2024-07-14 09:22:32.002] DEBUG Huge pages: disabled
+[2024-07-14 09:22:33.000] INFO  Anti-replay window: 64 packets
+[2024-07-14 09:22:33.001] DEBUG Sequence number: 64-bit
+[2024-07-14 09:22:34.000] INFO  Compression: disabled (CRIME mitigation)
+[2024-07-14 09:22:34.500] INFO  HKDF-SHA256 key derivation initialized
+[2024-07-14 09:22:34.501] DEBUG PRF iterations: 1
+[2024-07-14 09:22:34.600] INFO  X.509 certificate parsing module loaded
+[2024-07-14 09:22:34.700] DEBUG Certificate serial: 0x0A3B7C9D2E4F6A8B
+[2024-07-14 09:22:34.800] INFO  Client authentication: optional
+[2024-07-14 09:22:34.900] DEBUG Max fragment length negotiation: supported
+[2024-07-14 09:22:35.000] INFO  SNI (Server Name Indication): enabled
+[2024-07-14 09:22:35.100] DEBUG ALPN protocols: h2, http/1.1
+[2024-07-14 09:22:44.000] INFO  Beginning key generation sequence
+[2024-07-14 09:22:44.500] DEBUG Allocating secure memory for prime generation
+[2024-07-14 09:22:44.800] DEBUG Secure memory zeroed: 8192 bytes
+[2024-07-14 09:22:45.023] DEBUG Prime generation mode: STRUCTURED
+[2024-07-14 09:22:45.024] DEBUG Basis dimension: 2
+[2024-07-14 09:22:45.025] DEBUG Seed bit-length: 448
+[2024-07-14 09:22:45.026] DEBUG f(x) = B*x^2 + x + 1 where B is the prime basis
+[2024-07-14 09:22:45.100] WARN  Session metadata contains seed-derived values
+[2024-07-14 09:22:45.101] WARN  Recommendation: rotate session tokens before deployment
+[2024-07-14 09:22:46.000] INFO  Prime candidate p generated (1024 bits)
+[2024-07-14 09:22:46.500] INFO  Prime candidate q generated (1024 bits)
+[2024-07-14 09:22:46.501] DEBUG Miller-Rabin iterations: 40
+[2024-07-14 09:22:46.502] DEBUG Primality test: PASSED for both candidates
+[2024-07-14 09:22:47.000] INFO  RSA modulus N computed (2048 bits)
+[2024-07-14 09:22:47.001] DEBUG Public exponent e = 65537
+[2024-07-14 09:22:47.100] INFO  Key pair generation complete
+[2024-07-14 09:22:47.200] INFO  Exporting public key to pubkey.json
+[2024-07-14 09:22:47.300] DEBUG Key ID assigned: ARCH-2024-0x7F3A
+[2024-07-14 09:22:48.000] INFO  Encrypting message payload
+[2024-07-14 09:22:48.001] DEBUG Plaintext length: 43 bytes
+[2024-07-14 09:22:48.100] INFO  Ciphertext written to encrypted_message.bin
+[2024-07-14 09:22:48.200] INFO  Session metadata exported
+[2024-07-14 09:22:48.300] INFO  System parameters exported to system_params.xml
+[2024-07-14 09:22:48.400] INFO  Key generation sequence complete
+[2024-07-14 09:22:48.500] INFO  All artifacts written successfully
+[2024-07-14 09:22:48.600] INFO  CryptoEngine shutdown initiated
+[2024-07-14 09:22:48.700] DEBUG Secure memory wiped
+[2024-07-14 09:22:48.800] INFO  CryptoEngine shutdown complete
