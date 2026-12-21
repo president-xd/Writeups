@@ -1,0 +1,30 @@
+png_lsb_with_hdr     sha256=a41a6fd19da7 md5=9aa7bda59f56 sha1=37a296f736cf
+png_lsb_msg          sha256=d300091015ed md5=d08bbfdfc287 sha1=7300d8cbffa1
+wav_lsb_with_hdr     sha256=cfb377fde5c2 md5=3bb69193780a sha1=7a373cca09a4
+wav_lsb_msg          sha256=58f6aba01cab md5=17c8072dc43f sha1=e67fd0ea5fe9
+wav_lsb_all          sha256=cfb377fde5c2 md5=3bb69193780a sha1=7a373cca09a4
+png_no_tail          sha256=15f362d1f46d md5=b6b7c3e857b5 sha1=246cc9371b0c
+tail_zip             sha256=32f97f4f8664 md5=71eefecdd67e sha1=3bf1a3447e03
+receipt              sha256=e13c8ac9229b md5=8b38b6606be3 sha1=aa780936a8e5
+pcm                  sha256=68247ea8c1c8 md5=78a40e6af679 sha1=39942feb25cb
+rgb_raw              sha256=1972f9bd54b8 md5=b6079d7eb2db sha1=a6308e47c5d3
+'analyst-sana-2951' 5304282aebcb eb6a462e48f3
+'analyst-sana-2951\n' 9f7381d8093d f1ec2d2a7ddc
+'TX-778636' 2c2cd57449f1 d17a1be595b2
+'TX-778636\n' fb1237184e0e f1834ed29b92
+'PV-75865' f2ff62b8bda6 80009e78d183
+'PV-75865\n' cef682699c5f 88921aec5334
+'ARCH-77085' e0e9643d4e4f c78f697bb8ea
+'ARCH-77085\n' 68858095fab8 990df5e2da64
+'sftp://vault-gw.research.example/drop-a/TX-778636' 3be0f631d6f2 fbcce2d8d8e5
+'sftp://vault-gw.research.example/drop-a/TX-778636\n' fdf701c2e058 893826472bdb
+'vault-gw.research.example' f3edbcf2b353 ed4ebe7e9af8
+'vault-gw.research.example\n' 2cb4d4f680e2 518c6b078e49
+'analyst-sana-2951|TX-778636|sftp://vault-gw.research.example/drop-a/T 85bf4f410b3b 8376aa01a30d
+'analyst-sana-2951|TX-778636|sftp://vault-gw.research.example/drop-a/T d8d7c42af5c8 d3469542e11e
+'analyst-sana-2951:TX-778636' b1b2e991d4dd 6327cf0e0027
+'analyst-sana-2951:TX-778636\n' e87924dc277a 9c917976a23d
+'analyst-sana-2951_TX-778636' a6fab4a46e3c ac84bc783307
+'analyst-sana-2951_TX-778636\n' 36e9345cc61b 58f1f57caf68
+'2026-10-24T12:46:00+00:00,analyst-sana-2951,upload,photo_2951_02.png, 625c84f2e9ed c2449f9f73be
+'2026-10-24T12:46:00+00:00,analyst-sana-2951,upload,photo_2951_02.png, 83024aa8d16e cee37adb55e0
