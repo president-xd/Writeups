@@ -1,0 +1,3 @@
+A symbolic policy engine retained only reduced decision nodes. Recover complete acceptance histograms, including variables skipped by reductions and complemented references.
+
+Three dependent stages. Solve stage1.json using its embedded task and complete format. Save the exact witness in a UTF-8 text file. Run python open_stage.py witness.txt stage2.enc.json stage2.json. Repeat with stage2 witness and stage3.enc.json. Finally run python open_reward.py witness3.txt. No private generator, seed or author note is required. The key derivation and reward authentication are completely specified by the public helpers. These are custom evidence formats, not claims of a production protocol.
