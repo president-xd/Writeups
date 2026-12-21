@@ -1,0 +1,33 @@
+{
+  "id": 381,
+  "title": "Ghost Station",
+  "content": "Identify the public fuel-station address and saving displayed in the supplied roadside photograph. Submit the requested normalized TAS format.",
+  "category": "OSINT",
+  "hints": [
+    {
+      "index": 0,
+      "content": "The roadside price board and supermarket-docket wording help narrow the country.",
+      "penalty": 0,
+      "isUnlocked": true
+    },
+    {
+      "index": 1,
+      "content": "Correlate the road layout with public map imagery; the discount is printed on the foreground sign.",
+      "penalty": 0,
+      "isUnlocked": true
+    }
+  ],
+  "score": 450,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/381/attachment",
+    "fileSize": 6110531
+  },
+  "limit": 0,
+  "attempts": 15,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
