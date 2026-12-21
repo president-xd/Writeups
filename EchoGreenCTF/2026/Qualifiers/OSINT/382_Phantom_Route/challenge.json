@@ -1,0 +1,33 @@
+{
+  "id": 382,
+  "title": "Phantom Route",
+  "content": "Identify the public road and country in the supplied motorway photograph. Submit the country code, route class, and route number in TAS format.",
+  "category": "OSINT",
+  "hints": [
+    {
+      "index": 0,
+      "content": "Study the road signage conventions and landscape before narrowing candidate routes.",
+      "penalty": 0,
+      "isUnlocked": true
+    },
+    {
+      "index": 1,
+      "content": "A route designation can contain a leading letter followed by digits; split it into its two components.",
+      "penalty": 0,
+      "isUnlocked": true
+    }
+  ],
+  "score": 400,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/382/attachment",
+    "fileSize": 4603567
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
