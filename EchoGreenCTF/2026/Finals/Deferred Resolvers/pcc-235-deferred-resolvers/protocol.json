@@ -1,0 +1,24 @@
+{
+  "name": "Deferred Resolvers",
+  "objective": "A batch API authorizes a query plan before resolving its aliases. An import resolver can mutate the object table between the authorization and projection phases.",
+  "transport": "HTTP JSON; all actions POST unless specified GET",
+  "endpoints": {
+    "GET /objects": "Object aliases and generation descriptors",
+    "POST /plan": {
+      "steps": "list of id/op/alias/source/depends records"
+    },
+    "POST /execute": {
+      "plan": "token"
+    },
+    "POST /export": {
+      "ticket": "token",
+      "generation_digest": "SHA256"
+    }
+  },
+  "limits": {
+    "request_bytes": 262144,
+    "concurrent_connections": 24,
+    "socket_timeout_seconds": 8
+  },
+  "model": "Custom two-phase batch interpreter with explicitly documented semantics"
+}
