@@ -1,0 +1,20 @@
+{
+  "id": 377,
+  "title": "Project Pixel Veil",
+  "content": "Analyze the supplied synthetic media evidence and submit the final reconstruction flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 1000,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/377/attachment",
+    "fileSize": 1668903
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
