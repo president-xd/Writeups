@@ -1,0 +1,7 @@
+timestamp,user,action,file,destination,status
+2026-10-24T12:15:00+00:00,u104,preview,photo_2951_03.png,local-cache,OK
+2026-10-24T12:38:00+00:00,analyst-sana-2951,copy,photo_2951_01.jpg,staging:/research/incoming,OK
+2026-10-24T12:41:00+00:00,analyst-sana-2951,encode,photo_2951_02.png,local-process,OK
+2026-10-24T12:46:00+00:00,analyst-sana-2951,upload,photo_2951_02.png,sftp://vault-gw.research.example/drop-a/TX-778636,COMPLETE
+2026-10-24T12:48:00+00:00,analyst-sana-2951,upload,thumbnail_2951.png,public-thumbnail-cache,COMPLETE
+2026-10-24T12:53:00+00:00,u104,download,photo_2951_03.png,local-cache,OK
