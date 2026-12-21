@@ -1,0 +1,6 @@
+SYNTHETIC TRAINING MATERIAL
+Initial incident note:
+Several recipients reported that the notice's service reference did not resolve to the
+normal records portal. The archive scan and distribution copy were recovered separately.
+Treat timestamps as synthetic system records. Establish provenance by comparing artifacts;
+do not assume that a later timestamp alone proves malicious intent.
