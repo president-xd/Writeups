@@ -1,0 +1,20 @@
+{
+  "id": 378,
+  "title": "Project Silent Packet",
+  "content": "Analyze the synthetic network evidence and submit the final incident reconstruction flag.",
+  "category": "Forensics",
+  "hints": [],
+  "score": 787,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/378/attachment",
+    "fileSize": 1676866
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
