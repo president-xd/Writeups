@@ -1,0 +1,7 @@
+Catalogue Union
+
+A railway book catalogue also stores a sealed dispatch. Recover the dispatch through the search interface.
+
+GET /search?q=rail returns title and author columns from the catalogue.
+
+Connect to the instance URL supplied by the organizer. Recover its flag receipt.
