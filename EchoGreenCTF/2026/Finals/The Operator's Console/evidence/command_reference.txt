@@ -1,0 +1,10 @@
+NORTH QUAY INFRASTRUCTURE — OPERATOR COMMAND CARD
+
+help                 list available command forms
+status               display facility and power-bus status
+inspect <unit>       inspect one named unit
+reset volatile       clear transient counters
+history              display retained operator command history
+quit                 close the console
+
+The history ring is volatile. Persistent journal state is maintained by the controller between command calls. The reference card does not describe journal replay behavior.
