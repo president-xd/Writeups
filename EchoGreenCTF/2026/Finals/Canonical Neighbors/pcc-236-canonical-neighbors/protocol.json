@@ -1,0 +1,29 @@
+{
+  "name": "Canonical Neighbors",
+  "objective": "A tenant bridge signs profile envelopes, normalizes organization names, and routes recovery requests. Three independent representations of identity disagree.",
+  "transport": "HTTP JSON; all actions POST unless specified GET",
+  "endpoints": {
+    "GET /bridge": "Tenant aliases and parser profiles",
+    "POST /seal": {
+      "document": "raw JSON string"
+    },
+    "POST /resolve": {
+      "document": "same raw JSON",
+      "signature": "hex HMAC"
+    },
+    "POST /ticket": {
+      "identity": "token",
+      "tenant": "tenant spelling"
+    },
+    "POST /recover": {
+      "ticket": "token",
+      "destination": "tenant ID"
+    }
+  },
+  "limits": {
+    "request_bytes": 262144,
+    "concurrent_connections": 24,
+    "socket_timeout_seconds": 8
+  },
+  "model": "Actual JSON parsing and Unicode normalization with a custom envelope protocol"
+}
