@@ -1,0 +1,1 @@
+Synthetic intermediate steganography CTF. Suggested tools: ExifTool, file, sha256sum, binwalk, Python 3, Pillow, Audacity. One PNG may contain bytes after IEND. Audio uses PCM sample LSB. No real people, organizations, or destinations are represented.
