@@ -1,0 +1,1 @@
+Connect to the challenge TCP endpoint. Read the first banner line, send one plain text request line, then read the reply. Every connection starts a new native process. The source is intentionally provided.
