@@ -1,0 +1,5 @@
+timestamp_utc,user_id,qr_reference,outcome,client_note
+2026-11-21T09:04:00Z,lstone,QR-ORIG,SUCCESS,Internal portal landing page
+2026-11-21T09:19:00Z,amercer,QR-MOD,SUCCESS,External redirect accepted
+2026-11-21T09:57:00Z,lstone,QR-DECOY1,BLOCKED,Facilities portal; unrelated
+2026-11-21T10:21:00Z,amercer,QR-MOD,SUCCESS,Transfer confirmation viewed
