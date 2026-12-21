@@ -1,0 +1,2 @@
+The camera uses a conforming PNG encoder. Preserve original chunk boundaries; opening and re-saving the image may discard this record.
+Payload framing where applicable: 2-byte big-endian length, ASCII payload, 4-byte big-endian CRC32. Bits are most significant first. No seed is required.
