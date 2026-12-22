@@ -1,0 +1,591 @@
+===== session 200 {'content-type': 'application/json'}
+{
+ "username": "analyst"
+}
+===== overview 200 {'content-type': 'application/json'}
+{
+ "stats": {
+  "records": 24,
+  "partners": 8,
+  "requests": 4
+ },
+ "records": [
+  {
+   "id": "rec-101",
+   "title": "Quarterly partner review",
+   "classification": "Internal",
+   "date": "Today, 09:14",
+   "summary": "Review notes and partner account activity.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-102",
+   "title": "Northstar service renewal",
+   "classification": "Internal",
+   "date": "Today, 08:52",
+   "summary": "Renewal status, service scope, and current contacts.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-103",
+   "title": "Harbor operations handover",
+   "classification": "Internal",
+   "date": "Yesterday, 16:40",
+   "summary": "Shift handover notes from the operations team.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-104",
+   "title": "Atlas reconciliation sample",
+   "classification": "Partner",
+   "date": "Yesterday, 15:12",
+   "summary": "Sample entry used for routine receipt reconciliation.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-105",
+   "title": "Supplier assurance summary",
+   "classification": "Internal",
+   "date": "Yesterday, 14:03",
+   "summary": "Annual assurance review and supporting documents.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-106",
+   "title": "Lattice integration notes",
+   "classification": "Partner",
+   "date": "Yesterday, 12:28",
+   "summary": "Integration changes recorded during the latest sync.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-107",
+   "title": "Regional continuity plan",
+   "classification": "Restricted",
+   "date": "18 Nov 2026",
+   "summary": "Access to the complete plan requires a current approval.",
+   "status": "Review"
+  },
+  {
+   "id": "rec-108",
+   "title": "Cedar renewal checklist",
+   "classification": "Internal",
+   "date": "17 Nov 2026",
+   "summary": "Checklist for the upcoming renewal window.",
+   "status": "Current"
+  }
+ ],
+ "partners": [
+  {
+   "id": "atlas",
+   "name": "Atlas Records Exchange",
+   "description": "Document reconciliation · v2.8",
+   "status": "Healthy",
+   "sync": "09:02"
+  },
+  {
+   "id": "northstar",
+   "name": "Northstar Assurance",
+   "description": "Supplier verification · v1.9",
+   "status": "Healthy",
+   "sync": "08:41"
+  },
+  {
+   "id": "lattice",
+   "name": "Lattice Operations",
+   "description": "Service activity feed · v3.2",
+   "status": "Healthy",
+   "sync": "Yesterday"
+  },
+  {
+   "id": "harbor",
+   "name": "Harbor Continuity",
+   "description": "Continuity package transfer · v2.1",
+   "status": "Review",
+   "sync": "18 Nov"
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar Procurement",
+   "description": "Renewal workflow · v1.6",
+   "status": "Healthy",
+   "sync": "17 Nov"
+  },
+  {
+   "id": "meridian",
+   "name": "Meridian Audit",
+   "description": "Audit schedule exchange · v2.3",
+   "status": "Healthy",
+   "sync": "16 Nov"
+  },
+  {
+   "id": "orchid",
+   "name": "Orchid Delivery",
+   "description": "Delivery receipt matching · v2.0",
+   "status": "Healthy",
+   "sync": "15 Nov"
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood Identity",
+   "description": "Membership status sync · v1.4",
+   "status": "Healthy",
+   "sync": "14 Nov"
+  }
+ ],
+ "activity": [
+  {
+   "title": "Atlas reconciliation completed",
+   "detail": "Receipt batch 81A · 3 records reviewed",
+   "time": "09:14",
+   "icon": "↻"
+  },
+  {
+   "title": "Workflow moved to review",
+   "detail": "Regional continuity plan · owner: M. Chen",
+   "time": "08:57",
+   "icon": "☷"
+  },
+  {
+   "title": "Partner sync finished",
+   "detail": "Northstar Assurance · 12 items checked",
+   "time": "08:41",
+   "icon": "⌘"
+  },
+  {
+   "title": "Document receipt regenerated",
+   "detail": "Transfer TR-9081 · receipt available",
+   "time": "Yesterday",
+   "icon": "▧"
+  },
+  {
+   "title": "Access review assigned",
+   "detail": "Archive custody record · review window 5 days",
+   "time": "Yesterday",
+   "icon": "◷"
+  }
+ ]
+}
+===== records 200 {'content-type': 'application/json'}
+{
+ "description": "Operational records and their current metadata",
+ "items": [
+  {
+   "id": "rec-101",
+   "title": "Quarterly partner review",
+   "classification": "Internal",
+   "date": "Today, 09:14",
+   "summary": "Review notes and partner account activity.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-102",
+   "title": "Northstar service renewal",
+   "classification": "Internal",
+   "date": "Today, 08:52",
+   "summary": "Renewal status, service scope, and current contacts.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-103",
+   "title": "Harbor operations handover",
+   "classification": "Internal",
+   "date": "Yesterday, 16:40",
+   "summary": "Shift handover notes from the operations team.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-104",
+   "title": "Atlas reconciliation sample",
+   "classification": "Partner",
+   "date": "Yesterday, 15:12",
+   "summary": "Sample entry used for routine receipt reconciliation.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-105",
+   "title": "Supplier assurance summary",
+   "classification": "Internal",
+   "date": "Yesterday, 14:03",
+   "summary": "Annual assurance review and supporting documents.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-106",
+   "title": "Lattice integration notes",
+   "classification": "Partner",
+   "date": "Yesterday, 12:28",
+   "summary": "Integration changes recorded during the latest sync.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-107",
+   "title": "Regional continuity plan",
+   "classification": "Restricted",
+   "date": "18 Nov 2026",
+   "summary": "Access to the complete plan requires a current approval.",
+   "status": "Review"
+  },
+  {
+   "id": "rec-108",
+   "title": "Cedar renewal checklist",
+   "classification": "Internal",
+   "date": "17 Nov 2026",
+   "summary": "Checklist for the upcoming renewal window.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-109",
+   "title": "Orion service bulletin",
+   "classification": "Partner",
+   "date": "16 Nov 2026",
+   "summary": "Routine service bulletin received from the partner.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-110",
+   "title": "Westbridge quarterly notes",
+   "classification": "Internal",
+   "date": "15 Nov 2026",
+   "summary": "Quarterly notes and action tracking.",
+   "status": "Archived"
+  },
+  {
+   "id": "rec-111",
+   "title": "Transfer reconciliation",
+   "classification": "Internal",
+   "date": "15 Nov 2026",
+   "summary": "A reconciliation record for document transfers.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-112",
+   "title": "Eclipse continuity appendix",
+   "classification": "Restricted",
+   "date": "12 Nov 2026",
+   "summary": "Metadata retained while content access is under review.",
+   "status": "Sealed"
+  },
+  {
+   "id": "rec-113",
+   "title": "Redwood access review",
+   "classification": "Internal",
+   "date": "11 Nov 2026",
+   "summary": "Current member access review.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-114",
+   "title": "Meridian audit schedule",
+   "classification": "Internal",
+   "date": "10 Nov 2026",
+   "summary": "Scheduled audit windows and owner details.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-115",
+   "title": "Amber service transition",
+   "classification": "Partner",
+   "date": "09 Nov 2026",
+   "summary": "Transition steps and timing for the Amber service.",
+   "status": "Archived"
+  },
+  {
+   "id": "rec-116",
+   "title": "Field operations summary",
+   "classification": "Internal",
+   "date": "07 Nov 2026",
+   "summary": "Summary prepared for the field operations group.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-117",
+   "title": "Archive custody record",
+   "classification": "Restricted",
+   "date": "05 Nov 2026",
+   "summary": "Custody details for archived material.",
+   "status": "Review"
+  },
+  {
+   "id": "rec-118",
+   "title": "Quarterly risk register",
+   "classification": "Internal",
+   "date": "03 Nov 2026",
+   "summary": "Open items from the quarterly review.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-119",
+   "title": "Partner contact validation",
+   "classification": "Partner",
+   "date": "01 Nov 2026",
+   "summary": "Contact validation outcomes from the latest cycle.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-120",
+   "title": "Legacy endpoint inventory",
+   "classification": "Internal",
+   "date": "28 Oct 2026",
+   "summary": "Older integration endpoints retained for audit.",
+   "status": "Archived"
+  },
+  {
+   "id": "rec-121",
+   "title": "Orchid delivery record",
+   "classification": "Partner",
+   "date": "26 Oct 2026",
+   "summary": "Delivery details and receipt matching state.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-122",
+   "title": "On-call escalation map",
+   "classification": "Internal",
+   "date": "24 Oct 2026",
+   "summary": "Escalation contacts for supported operations.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-123",
+   "title": "Policy acknowledgement log",
+   "classification": "Internal",
+   "date": "22 Oct 2026",
+   "summary": "Acknowledgements received from workspace members.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-124",
+   "title": "Partner data retention review",
+   "classification": "Internal",
+   "date": "20 Oct 2026",
+   "summary": "Retention settings and review date.",
+   "status": "Review"
+  },
+  {
+   "id": "rec-125",
+   "title": "Service desk weekly digest",
+   "classification": "Internal",
+   "date": "18 Oct 2026",
+   "summary": "Weekly summary of service desk activity.",
+   "status": "Current"
+  },
+  {
+   "id": "rec-eclipse-772",
+   "title": "Eclipse continuity appendix",
+   "classification": "Restricted",
+   "date": "12 Nov 2026",
+   "summary": "Metadata retained while content access is under review.",
+   "status": "Sealed"
+  }
+ ]
+}
+===== partners 200 {'content-type': 'application/json'}
+{
+ "description": "Connected organizations and exchange services",
+ "items": [
+  {
+   "id": "atlas",
+   "name": "Atlas Records Exchange",
+   "description": "Document reconciliation · v2.8",
+   "status": "Healthy",
+   "sync": "09:02"
+  },
+  {
+   "id": "northstar",
+   "name": "Northstar Assurance",
+   "description": "Supplier verification · v1.9",
+   "status": "Healthy",
+   "sync": "08:41"
+  },
+  {
+   "id": "lattice",
+   "name": "Lattice Operations",
+   "description": "Service activity feed · v3.2",
+   "status": "Healthy",
+   "sync": "Yesterday"
+  },
+  {
+   "id": "harbor",
+   "name": "Harbor Continuity",
+   "description": "Continuity package transfer · v2.1",
+   "status": "Review",
+   "sync": "18 Nov"
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar Procurement",
+   "description": "Renewal workflow · v1.6",
+   "status": "Healthy",
+   "sync": "17 Nov"
+  },
+  {
+   "id": "meridian",
+   "name": "Meridian Audit",
+   "description": "Audit schedule exchange · v2.3",
+   "status": "Healthy",
+   "sync": "16 Nov"
+  },
+  {
+   "id": "orchid",
+   "name": "Orchid Delivery",
+   "description": "Delivery receipt matching · v2.0",
+   "status": "Healthy",
+   "sync": "15 Nov"
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood Identity",
+   "description": "Membership status sync · v1.4",
+   "status": "Healthy",
+   "sync": "14 Nov"
+  }
+ ]
+}
+===== documents 200 {'content-type': 'application/json'}
+{
+ "description": "Shared documents and transfer receipts",
+ "items": [
+  {
+   "id": "DOC-4402",
+   "title": "Atlas transfer receipt",
+   "classification": "Partner",
+   "date": "Today, 09:14",
+   "status": "Available",
+   "summary": "Receipt for transfer batch TR-9081."
+  },
+  {
+   "id": "DOC-4388",
+   "title": "Northstar assurance summary",
+   "classification": "Internal",
+   "date": "Yesterday",
+   "status": "Available",
+   "summary": "Current assurance status and review dates."
+  },
+  {
+   "id": "DOC-4301",
+   "title": "Eclipse continuity appendix",
+   "classification": "Restricted",
+   "date": "12 Nov 2026",
+   "status": "Sealed",
+   "summary": "Document access is restricted pending a current approval."
+  },
+  {
+   "id": "DOC-4260",
+   "title": "Harbor continuity package",
+   "classification": "Partner",
+   "date": "18 Nov 2026",
+   "status": "Review",
+   "summary": "Transfer package awaiting a partner status review."
+  }
+ ]
+}
+===== workflows 200 {'content-type': 'application/json'}
+{
+ "description": "Approval requests and recent workflow transitions",
+ "items": [
+  {
+   "id": "WF-2481",
+   "title": "Regional continuity plan",
+   "status": "In review",
+   "owner": "M. Chen",
+   "updated": "08:57"
+  },
+  {
+   "id": "WF-2478",
+   "title": "Partner data retention review",
+   "status": "Awaiting owner",
+   "owner": "J. Lee",
+   "updated": "Yesterday"
+  },
+  {
+   "id": "WF-2462",
+   "title": "Cedar renewal checklist",
+   "status": "Approved",
+   "owner": "J. Lee",
+   "updated": "17 Nov"
+  },
+  {
+   "id": "WF-2451",
+   "title": "Archive custody record",
+   "status": "In review",
+   "owner": "R. Patel",
+   "updated": "15 Nov"
+  }
+ ]
+}
+===== activity 200 {'content-type': 'application/json'}
+{
+ "description": "Recent operational and integration activity",
+ "items": [
+  {
+   "title": "Atlas reconciliation completed",
+   "detail": "Receipt batch 81A · 3 records reviewed",
+   "time": "09:14",
+   "icon": "↻"
+  },
+  {
+   "title": "Workflow moved to review",
+   "detail": "Regional continuity plan · owner: M. Chen",
+   "time": "08:57",
+   "icon": "☷"
+  },
+  {
+   "title": "Partner sync finished",
+   "detail": "Northstar Assurance · 12 items checked",
+   "time": "08:41",
+   "icon": "⌘"
+  },
+  {
+   "title": "Document receipt regenerated",
+   "detail": "Transfer TR-9081 · receipt available",
+   "time": "Yesterday",
+   "icon": "▧"
+  },
+  {
+   "title": "Access review assigned",
+   "detail": "Archive custody record · review window 5 days",
+   "time": "Yesterday",
+   "icon": "◷"
+  },
+  {
+   "title": "Integration status updated",
+   "detail": "Harbor Continuity · partner review in progress",
+   "time": "18 Nov",
+   "icon": "⌘"
+  },
+  {
+   "title": "Workflow approved",
+   "detail": "Cedar renewal checklist · approved by J. Lee",
+   "time": "17 Nov",
+   "icon": "☷"
+  },
+  {
+   "title": "Record archived",
+   "detail": "Westbridge quarterly notes · retention policy applied",
+   "time": "15 Nov",
+   "icon": "▤"
+  },
+  {
+   "title": "Eclipse appendix moved to sealed retention",
+   "detail": "Record rec-eclipse-772 · workflow WF-2407 · content access under review",
+   "time": "12 Nov",
+   "icon": "▤"
+  },
+  {
+   "title": "Atlas preview service updated",
+   "detail": "Receipt matching policy · deployment 2.8.4",
+   "time": "11 Nov",
+   "icon": "↻"
+  },
+  {
+   "title": "Transfer TR-9081 received",
+   "detail": "Atlas Records Exchange · receipt retained in Document Center",
+   "time": "10 Nov",
+   "icon": "▧"
+  }
+ ]
+}
+=== preview 104 200 {'date': 'Fri, 04 Dec 2026 11:54:49 GMT', 'content-length': '76', 'content-type': 'application/json'} {"message":"The reconciliation completed. No preview receipt was required."}
+=== preview hpp 200 {'date': 'Fri, 04 Dec 2026 11:54:49 GMT', 'content-length': '254', 'content-type': 'application/json'} {"message":"A partner preview receipt is ready for review.","receipt":"eyJhdWQiOiJyZW5kZXJlci1wcmV2aWV3IiwiZXhwIjoxNzk2Mzg2MTg5LCJyZWNvcmQiOiJyZWMtZWNsaXBzZS03NzIiLCJzdWIiOiJhbmFseXN0In0.tCmVfd2BEZrEal3fkgwgLY76GuJvzbh8CDoQ9Z5T17I","reference":"TR-9081"}
+{'eclipse_session': 'eyJleHAiOjE3OTYzODg4ODcsInN1YiI6ImFuYWx5c3QifQ.AHTFRYaa9Wc7HNb4f0nNmJAsmo1qXbv60ZLNZ8l86Gk'}
