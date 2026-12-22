@@ -1,0 +1,11 @@
+# Blackwing Protocol notes
+- Checker: len==36, 36-round custom mixer (xorshift32 schedule, 8-word table T, 4 branch types), final 32-bit fold must == 0xbdcd40b2; global at .data 0x4010 must be nonzero (ptrace anti-debug only xors it with 0xdeadbeef).
+- Emulator bw.py verified vs gdb (eax at 0x137f).
+- ONLY a 32-bit check => ~2^(8*31-32) accepted inputs. Brute of tail after `the_blackwing_remembers_` gave 22 accepted inputs (all verified real binary prints "The blackwing remembers."), e.g.:
+  - TAS{the_blackwing_remembers_a_mufku}
+  - TAS{the_blackwing_remembers_dunk1gz}
+  - TAS{the_blackwing_remembers_qicazd_}
+- Intended flag must be a meaningful phrase; searching dictionary phrase space (dfs2.c) for a meaningful hit.
+- RevBlackwing2: re-checked the binary. init/fini_array are standard frame_dummy/__do_global_dtors_aux, there are no hidden bytes in ELF gaps, and the only conditions are fold==0xbdcd40b2 and G!=0 (a 32-bit check, so the flag can't be recovered uniquely).
+- Format sheet: 6 leet words (a4 e3 i1 o0, sometimes t7), 31 chars. Tested ~40M LLM-phrase variants (RevBlackwing2_llm*.txt via RevBlackwing2_var*.py + RevBlackwing2_chk) and grammar/vocab searches (RevBlackwing2_ps/tps): only gibberish collisions (RevBlackwing2_h_*.txt), nothing natural, nothing queued.
+- Unfinished: RevBlackwing2_slot.c (swap one word of each LLM 6-word phrase for every 10k word, then leet) was written but never compiled or run; the blackwing+protocol+4-word search (t1.txt) was stopped partway.
