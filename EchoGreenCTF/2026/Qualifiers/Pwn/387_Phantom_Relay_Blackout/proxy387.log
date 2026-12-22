@@ -1,0 +1,22 @@
+listening 127.0.0.1:18397 -> wss://buraqctf.com/api/proxy/01a2415b-3a7c-76bb-b56c-4f4f1f050448
+session closed, ws code 1006
+Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<proxy.<locals>.handle.<locals>.down() done, defined at D:\buraq-ctf\_platform\ctf.py:109> exception=ConnectionClosedError(None, Close(code=<CloseCode.NORMAL_CLOSURE: 1000>, reason=''), None)>
+Traceback (most recent call last):
+  File "C:\Users\president-xd\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\protocol.py", line 584, in parse
+    raise EOFError("unexpected end of stream")
+EOFError: unexpected end of stream
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\buraq-ctf\_platform\ctf.py", line 110, in down
+    async for msg in ws:
+        writer.write(msg if isinstance(msg, bytes) else msg.encode())
+        await writer.drain()
+  File "C:\Users\president-xd\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\connection.py", line 238, in __aiter__
+    yield await self.recv()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\president-xd\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\connection.py", line 323, in recv
+    raise self.close_exc
+websockets.exceptions.ConnectionClosedError: sent 1000 (OK); no close frame received
