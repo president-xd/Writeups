@@ -1,0 +1,20 @@
+{
+  "id": 384,
+  "title": "Project Eclipse",
+  "content": "Eclipse Operations Portal is an isolated Web challenge. Start your assigned instance, sign in with analyst / ledger-2026, and investigate the portal. Submit the runtime-generated platform flag exactly as revealed.",
+  "category": "Web",
+  "hints": [],
+  "score": 1000,
+  "type": "DynamicContainer",
+  "context": {
+    "closeTime": 1796384476154,
+    "extensionsUsed": 0,
+    "instanceEntry": "01a240c0-5487-791b-b2f8-f0245d2b2076",
+    "url": null,
+    "fileSize": null
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
