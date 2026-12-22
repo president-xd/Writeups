@@ -1,0 +1,20 @@
+{
+  "id": 368,
+  "title": "Eclipse",
+  "content": "Reverse the supplied executable and recover the accepted TAS flag.",
+  "category": "Reverse",
+  "hints": [],
+  "score": 483,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/368/attachment",
+    "fileSize": 67496
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
