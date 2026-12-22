@@ -1,0 +1,20 @@
+{
+  "id": 385,
+  "title": "Project Mirror Maze",
+  "content": "Mirror Maze is an isolated Web challenge. Start your assigned instance, sign in with nora.chen / studio-2026, and investigate the workspace. Submit the runtime-generated platform flag exactly as revealed.",
+  "category": "Web",
+  "hints": [],
+  "score": 1000,
+  "type": "DynamicContainer",
+  "context": {
+    "closeTime": 1796384482941,
+    "extensionsUsed": 0,
+    "instanceEntry": "01a240c0-6f19-7021-9c3f-6e3426536243",
+    "url": null,
+    "fileSize": null
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
