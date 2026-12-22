@@ -1,0 +1,3 @@
+tpl X Y W W W W
+HIT TAS{bl4ckw1ng_pr0t0c0l_tw0_y_r1sk_p} G=618fdfee
+HIT TAS{bl4ckw1ng_pr070c0l_d3_0n_m4_s4n} G=0756d5e9
