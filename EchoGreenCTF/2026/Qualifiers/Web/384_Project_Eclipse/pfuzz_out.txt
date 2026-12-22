@@ -1,0 +1,2 @@
+(200, ('message', 'receipt', 'reference'), 'A partner preview receipt is ready for review.', 'TR-9081', None)
+done
