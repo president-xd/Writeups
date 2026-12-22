@@ -1,0 +1,3 @@
+HIT TAS{ptrace_on_blackwing_an_xorshift}
+HIT TAS{symbolic_the_ignore_hides_never}
+HIT TAS{bypass_wind_turn_string_carries}
