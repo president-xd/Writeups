@@ -1,0 +1,7 @@
+296 tokens
+HIT TAS{ptrace_on_blackwing_an_xorshift}
+HIT TAS{then_meet_refuses_symbols_check}
+HIT TAS{mixer_speak_slot_refuses_xxhash}
+HIT TAS{it_listens_rotations_time_talks}
+HIT TAS{ptrace_judges_does_debug_cannot}
+HIT TAS{every_outputs_time_before_folds}
