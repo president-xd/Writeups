@@ -1,0 +1,12 @@
+Phantom-Relay-Blackout | BURAQ isolated lab
+FRAME c5119cac6cdec8d8 697e383cc7c348c5bd2c2421cd05433696a4c1a3d528d1c2
+Submit the recovered frame as hexadecimal:
+FRAME de1acd970803c0b1 882da928d32e03c6a453d4f392583b7fe376699875842138
+Submit SHA256 of the two recovered frames concatenated in transmission order (raw bytes), as hexadecimal:
+Relay accepted. Starting isolated guest.
+Phantom-Relay-Blackout | BURAQ isolated lab
+FRAME 9404cfdaab210aeb 8ee05696338b8a85a6a34843ccb611337108da1b8ae5be4a
+Submit the recovered frame as hexadecimal:
+FRAME a77f59d6ca8aebf4 8ce62fd88a946166303a752f565535d31c2b8b14262ddea3
+Submit SHA256 of the two recovered frames concatenated in transmission order (raw bytes), as hexadecimal:
+Relay accepted. Starting isolated guest.
