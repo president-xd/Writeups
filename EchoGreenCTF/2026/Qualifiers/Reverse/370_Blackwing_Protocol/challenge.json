@@ -1,0 +1,20 @@
+{
+  "id": 370,
+  "title": "Blackwing Protocol",
+  "content": "Reverse the supplied Linux binary and recover its accepted input.",
+  "category": "Reverse",
+  "hints": [],
+  "score": 1000,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/370/attachment",
+    "fileSize": 3221
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
