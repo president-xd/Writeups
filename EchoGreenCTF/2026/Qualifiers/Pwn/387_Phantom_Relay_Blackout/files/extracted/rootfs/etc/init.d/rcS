@@ -1,0 +1,44 @@
+#!/bin/sh
+chown -R root:root /
+chmod 700 /root
+chown -R ctf:ctf /home/ctf
+
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -t tmpfs tmpfs /tmp
+mkdir /dev/pts
+mount -t devpts devpts /dev/pts
+
+echo 1 > /proc/sys/kernel/dmesg_restrict
+echo 1 > /proc/sys/kernel/kptr_restrict
+
+chmod 400 /sys/kernel/notes
+
+echo phantom-relay-blackout > /proc/sys/kernel/hostname
+cat /banner
+
+if [ ! -e "/dev/sdb" ];then
+	echo "[!] Required instance media unavailable"
+	poweroff -f
+	exit 1
+else
+	# safe-copying procedure
+	umask 077
+	dd if=/dev/sdb of=/flag bs=1M count=1 iflag=direct oflag=direct 1>&/dev/null || { poweroff -f; exit 1; }
+	head -c 69 /flag > /flag.runtime || { poweroff -f; exit 1; }
+	mv /flag.runtime /flag || { poweroff -f; exit 1; }
+	echo 1 > /sys/block/sdb/device/delete
+	echo 3 > /proc/sys/vm/drop_caches
+fi
+
+chown root:root /flag
+chmod 0400 /flag
+
+insmod /root/d3kbus.ko
+
+echo -e "\nBoot took $(cut -d' ' -f1 /proc/uptime) seconds\n"
+
+cd /home/ctf
+su ctf -c sh
+
+poweroff -d 0  -f
