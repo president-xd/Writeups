@@ -1,0 +1,9 @@
+HIT TAS{find_xor_still_but_fold_pi_back} G=ddbfee75
+HIT TAS{word_too_wins_so_all_byte_mixes} G=8230bab3
+HIT TAS{read_memory_then_unfold_his_bit} G=74e7355b
+HIT TAS{its_pattern_watches_so_seek_xor} G=64ff4824
+HIT TAS{fake_echoes_keeps_at_cold_ghost} G=ccfe7220
+HIT TAS{the_last_magic_wins_back_an_one} G=9c232e53
+HIT TAS{its_heart_keeps_inside_wrong_pi} G=8ab8f111
+HIT TAS{real_end_sings_cold_dark_to_xor} G=2ada376f
+HIT TAS{dead_wind_wins_his_sky_to_a_bit} G=d121b2fb
