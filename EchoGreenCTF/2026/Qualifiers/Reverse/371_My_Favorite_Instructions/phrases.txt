@@ -1,0 +1,41 @@
+recover the input sequence that survives the instruction stream
+I have two favorite instructions and I'm not afraid to use them
+i have two favorite instructions and im not afraid to use them
+i have two favourite instructions and im not afraid to use them
+i have 2 favorite instructions and i am not afraid to use them
+I have two favorite instructions and I am not afraid to use them
+i have two favorite instructions and i am not afraid to use them
+i have two favorite instructions and im not afraid to use them!
+two favorite instructions bsr and bzhi make a ternary circuit
+bsr and bzhi are my two favorite instructions
+bsr and bzhi form a ternary circuit that accepts your sequence
+the ternary circuit accepts your sequence
+the instruction sequence collapses
+the instruction stream is incomplete
+bsr keeps the old value on zero and bzhi zeroes the high bits
+bsr keeps the old value when the source is zero
+when the source is zero bsr keeps the destination unchanged
+bsr with zero source leaves the destination untouched and bzhi
+the input sequence survives the instruction stream
+recover the input sequence that survives the ternary circuit
+recover the trit sequence that survives the instruction stream
+three hundred forty eight trits survive the instruction stream
+my favorite instructions are bsr and bzhi
+bsr and bzhi as ternary gates three hundred forty eight trits
+ternary logic hides inside bsr and bzhi
+the ternary circuit accepts your sequence of three hundred forty eight trits
+a verifier has been reduced to a small executable
+its acceptance condition is anything but ordinary
+strings are not the answer understand the data transformations
+understand the data transformations and the machine level semantics
+understand the data transformations and machine level semantics
+strings are not the answer understand the machine level semantics
+the acceptance condition is anything but ordinary
+bsr and bzhi survive the instruction stream
+bit scan reverse and zero high bits are my favorite instructions
+bit scan reverse and zero high bits starting with specified bit position
+bsr leaves the destination unchanged when the source is zero
+the machine level semantics of bsr and bzhi are the answer
+ternary encoding of the flag survives the instruction stream
+undefined behaviour of bsr on zero is the key to the circuit
+undefined behavior of bsr on zero is the key to the circuit
