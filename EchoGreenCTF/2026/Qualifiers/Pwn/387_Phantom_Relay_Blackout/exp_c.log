@@ -1,0 +1,16 @@
+
+=== Fri Dec  4 17:09:26 2026 wait=45.0 payload=b'exit\n' nonl=False
+Phantom-Relay-Blackout | BURAQ isolated lab
+FRAME 7cc82e92ce444ed1 4d5ff1617952ff88b98fc68efa73d43dcddbabf47fbd5bfd
+Submit the recovered frame as hexadecimal:
+FRAME 2d73b6f0ba52534f 0fe2f60fd0c9e3a69d6e74aa3173fc245578269a1ec5e9ea
+Submit SHA256 of the two recovered frames concatenated in transmission order (raw bytes), as hexadecimal:
+Relay accepted. Starting isolated guest.
+
+=== Fri Dec  4 17:10:29 2026 wait=30.0 payload=b'sleep 25; exit\n' nonl=False
+Phantom-Relay-Blackout | BURAQ isolated lab
+FRAME e637def7e5266cb7 7df9b37b3d33a5f0358ea3fc84586e7b012253a43986eadf
+Submit the recovered frame as hexadecimal:
+FRAME 72ca62feaae86489 c86fd34bc18beca750a059fc0c9e876e42bfc57c51ee518a
+Submit SHA256 of the two recovered frames concatenated in transmission order (raw bytes), as hexadecimal:
+Relay accepted. Starting isolated guest.
