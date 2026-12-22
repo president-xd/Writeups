@@ -1,0 +1,1 @@
+('/api/documents/redeem', 200, '{"title":"Eclipse continuity appendix","classification":"Restricted","content":"CONTINUITY APPENDIX — CONTROLLED COPY\\n\\nThe transfer recovery sequence remains active for the Orion/Eclipse workspace. ')
