@@ -1,0 +1,7 @@
+Project Eclipse (384)
+1. Login analyst/ledger-2026 (POST /api/session).
+2. HPP on GET /api/partners/atlas/preview?recordId=rec-104&recordId=rec-eclipse-772 : validation checks first recordId, handler uses last
+   -> signed receipt {aud:renderer-preview, record:rec-eclipse-772}.
+3. Hidden route GET /api/documents/redeem?receipt=<receipt> (found by depth-2 app-word path fuzz, WebEclipse3_d2.py; /api/documents/redeem without receipt
+   returns 422 'query.receipt required') returns the sealed Eclipse continuity appendix containing the runtime flag.
+PoC: python WebEclipse3_solve.py
