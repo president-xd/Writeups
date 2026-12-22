@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\buraq-ctf\Pwn\386_Phantom_Relay\solve.py", line 58, in <module>
+    m = until(rb'FRAME ([0-9a-fA-F]{16}) ([0-9a-fA-F]+)')
+  File "D:\buraq-ctf\Pwn\386_Phantom_Relay\solve.py", line 47, in until
+    rd()
+    ~~^^
+  File "D:\buraq-ctf\Pwn\386_Phantom_Relay\solve.py", line 32, in rd
+    raise EOFError(buf[-2000:])
+EOFError: b''
