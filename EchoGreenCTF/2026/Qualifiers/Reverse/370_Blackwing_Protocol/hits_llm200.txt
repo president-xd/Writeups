@@ -1,0 +1,11 @@
+HIT TAS{ptrace_on_blackwing_an_xorshift}
+HIT TAS{key_mixer_deadbeef_check_follow}
+HIT TAS{symbolic_the_ignore_hides_never}
+HIT TAS{constants_back_math_replay_anti}
+HIT TAS{truth_tracer_bait_remembers_crc}
+HIT TAS{path_blackwing_pi_keystream_bit}
+HIT TAS{code_middle_skip_analysis_input}
+HIT TAS{beats_symbolic_explain_but_with}
+HIT TAS{bypass_unfold_replay_rounds_fnv}
+HIT TAS{back_wrong_debuggers_hash_never}
+HIT TAS{doesnt_recover_flips_unwind_use}
