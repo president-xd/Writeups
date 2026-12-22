@@ -1,0 +1,4 @@
+HIT TAS{implementing_parker_switzerland} G=75f98121
+HIT TAS{maturity_manufacturing_detailed} G=966df834
+HIT TAS{subsequent_neighbours_ancestors} G=e2012161
+HIT TAS{threads_encouragement_strategic} G=60a49a10
