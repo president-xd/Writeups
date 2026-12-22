@@ -1,0 +1,20 @@
+{
+  "id": 369,
+  "title": "TAS Field Agent",
+  "content": "Analyze the offline diagnostic binary, encrypted session archive, and synthetic capture.",
+  "category": "Reverse",
+  "hints": [],
+  "score": 787,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/369/attachment",
+    "fileSize": 793366
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
