@@ -1,0 +1,3 @@
+BASE single (404, '{"detail": "Record is not available for partner preview"}')
+BASE hpp (200, '{"message": "A partner preview receipt is ready for review.", "reference": "TR-9081"}')
+BASE r104 (200, '{"message": "The reconciliation completed. No preview receipt was required."}')
