@@ -1,0 +1,688 @@
+A N V
+N V N
+B D N R
+R B D N
+A N R V C A N V
+A N V C A N R V
+A N V C A N V R
+A N V R C A N V
+D N R V
+D N V R
+A N R V C N R V
+A N R V C N V R
+A N V R C N R V
+A N V R C N V R
+N R V C A N R V
+N R V C A N V R
+N V R C A N R V
+N V R C A N V R
+B D A N
+B A N R
+R B A N
+D A N V
+D N P N
+N P D N
+A N R V
+A N V R
+A N V A N C N V
+A N V C A N V N
+A N V C N V A N
+A N V N C A N V
+N V A N C A N V
+N V C A N V A N
+A N R V C N V N
+A N R V N C N V
+A N V C N R V N
+A N V C N V R N
+A N V N C N R V
+A N V N C N V R
+A N V R C N V N
+A N V R N C N V
+N R V A N C N V
+N R V C A N V N
+N R V C N V A N
+N R V N C A N V
+N V A N C N R V
+N V A N C N V R
+N V C A N R V N
+N V C A N V R N
+N V C N R V A N
+N V C N V R A N
+N V N C A N R V
+N V N C A N V R
+N V R A N C N V
+N V R C A N V N
+N V R C N V A N
+N V R N C A N V
+A N R V C B A N
+A N V C B A N R
+A N V C R B A N
+A N V R C B A N
+N R V C N R V N
+N R V C N V R N
+N R V N C N R V
+N R V N C N V R
+N V R C N R V N
+N V R C N V R N
+N V R N C N R V
+N V R N C N V R
+B N R N
+A N R V C B N R
+A N R V C R B N
+A N V R C B N R
+A N V R C R B N
+N R V C B A N R
+N R V C R B A N
+N V R C B A N R
+N V R C R B A N
+D N V N
+N V D N
+A N P N
+N P A N
+B N P N
+N R V N
+N V R N
+N V P N
+A N V C D A N V
+D A N V C A N V
+A N R V C D N V
+A N V C D N R V
+A N V C D N V R
+A N V R C D N V
+D A N R V C N V
+D A N V C N R V
+D A N V C N V R
+D A N V R C N V
+D N R V C A N V
+D N V C A N R V
+D N V C A N V R
+D N V R C A N V
+N R V C D A N V
+N V C D A N R V
+N V C D A N V R
+N V R C D A N V
+A N V N C N V N
+N V A N C N V N
+N V N C A N V N
+N V N C N V A N
+D N R V C N R V
+D N R V C N V R
+D N V R C N R V
+D N V R C N V R
+N R V C D N R V
+N R V C D N V R
+N V R C D N R V
+N V R C D N V R
+A N V A N C B N
+A N V N C B A N
+N V A N C B A N
+A N V N
+N V A N
+A N V A N P A N
+N R V N C N V N
+N V N C N R V N
+N V N C N V R N
+N V R N C N V N
+A N R V N C B N
+A N V C B N R N
+A N V N C B N R
+A N V N C R B N
+A N V R N C B N
+N R V A N C B N
+N R V N C B A N
+N V A N C B N R
+N V A N C R B N
+N V C B A N R N
+N V C B N R A N
+N V N C B A N R
+N V N C R B A N
+N V R A N C B N
+N V R N C B A N
+B A N C B A N R
+B A N C R B A N
+B A N R C B A N
+R B A N C B A N
+N R V C B N R N
+N R V N C B N R
+N R V N C R B N
+N V R C B N R N
+N V R N C B N R
+N V R N C R B N
+B A N R C B N R
+B A N R C R B N
+B N R C B A N R
+B N R C R B A N
+R B A N C B N R
+R B A N C R B N
+R B N C B A N R
+R B N C R B A N
+A N V C N V P N
+A N V P N C N V
+N V C A N V P N
+N V C N V P A N
+N V P A N C N V
+N V P N C A N V
+B D A N R
+R B D A N
+N R V C N V P N
+N R V P N C N V
+N V C N R V P N
+N V P N C N R V
+N V P N C N V R
+N V R C N V P N
+D A N R V
+D A N V R
+A N V C D N V N
+A N V C N V D N
+A N V D N C N V
+A N V N C D N V
+D A N V C N V N
+D A N V N C N V
+D N V A N C N V
+D N V C A N V N
+D N V C N V A N
+D N V N C A N V
+N V A N C D N V
+N V C A N V D N
+N V C D A N V N
+N V C D N V A N
+N V C N V D A N
+N V D A N C N V
+N V D N C A N V
+N V N C D A N V
+A N V C B D A N
+D A N V C B A N
+D N R V C B N R
+D N R V C R B N
+D N V R C B N R
+D N V R C R B N
+N R V C B D N R
+N R V C R B D N
+N V R C B D N R
+N V R C R B D N
+A N R V C B D N
+A N V C B D N R
+A N V C R B D N
+A N V R C B D N
+D A N R V C B N
+D A N V C B N R
+D A N V C R B N
+D A N V R C B N
+D N R V C B A N
+D N V C B A N R
+D N V C R B A N
+D N V R C B A N
+N R V C B D A N
+N V C B D A N R
+N V C R B D A N
+N V R C B D A N
+D N R V C N V N
+D N R V N C N V
+D N V C N R V N
+D N V C N V R N
+D N V N C N R V
+D N V N C N V R
+D N V R C N V N
+D N V R N C N V
+N R V C D N V N
+N R V C N V D N
+N R V D N C N V
+N R V N C D N V
+N V C D N R V N
+N V C D N V R N
+N V C N R V D N
+N V C N V R D N
+N V D N C N R V
+N V D N C N V R
+N V N C D N R V
+N V N C D N V R
+N V R C D N V N
+N V R C N V D N
+N V R D N C N V
+N V R N C D N V
+D N P D N
+A N R V P D A N
+D A N R V P A N
+N V N C B N R N
+B A N C B N R N
+B A N R N C B N
+B N C B A N R N
+B N C B N R A N
+B N R A N C B N
+B N R N C B A N
+B N R C B N R N
+B N R N C B N R
+B N R N C R B N
+R B N C B N R N
+D A N R V D A N
+D A N V R D A N
+B D N R N
+B N R D N
+B N C B N
+A N P D N
+D A N P N
+D N P A N
+N P D A N
+N V C B N C B N
+N R V C N R V
+N R V C N V R
+N V R C N R V
+N V R C N V R
+D N R V C D N V
+D N V C D N R V
+D N V C D N V R
+D N V R C D N V
+D N R V N
+D N V R N
+N R V D N
+N V R D N
+D A N V C D N V
+D N V C D A N V
+N V C B N
+A N R V C N V
+A N V C N R V
+A N V C N V R
+A N V R C N V
+N R V C A N V
+N V C A N R V
+N V C A N V R
+N V R C A N V
+B D N P N
+B N P D N
+N V C N V N P N
+N V N C N V P N
+N V N P N C N V
+N V P N C N V N
+A N V C B N P N
+A N V P N C B N
+N V C B A N P N
+N V C B N P A N
+N V P A N C B N
+N V P N C B A N
+N R V P N
+N R V C B N P N
+N R V P N C B N
+N V P N C B N R
+N V P N C R B N
+N V R C B N P N
+D N V D N
+A N V C A N V
+B D N R C B N R
+B D N R C R B N
+B N R C B D N R
+B N R C R B D N
+R B D N C B N R
+R B D N C R B N
+R B N C B D N R
+R B N C R B D N
+N V C N V
+B A N R N
+B N R A N
+D N V P N
+N V P D N
+B A N C B D N R
+B A N C R B D N
+B A N R C B D N
+B D A N C B N R
+B D A N C R B N
+B D A N R C B N
+B D N C B A N R
+B D N C R B A N
+B D N R C B A N
+B N C B D A N R
+B N C R B D A N
+B N R C B D A N
+R B A N C B D N
+R B D A N C B N
+R B D N C B A N
+R B N C B D A N
+B A N C B D A N
+B D A N C B A N
+A N P A N
+D N R V N C B N
+D N V C B N R N
+D N V N C B N R
+D N V N C R B N
+D N V R N C B N
+N R V D N C B N
+N R V N C B D N
+N V C B D N R N
+N V C B N R D N
+N V D N C B N R
+N V D N C R B N
+N V N C B D N R
+N V N C R B D N
+N V R D N C B N
+N V R N C B D N
+A N R V N
+A N V R N
+N R V A N
+N V R A N
+A N V D N C B N
+A N V N C B D N
+D A N V N C B N
+D N V A N C B N
+D N V N C B A N
+N V A N C B D N
+N V D A N C B N
+N V D N C B A N
+N V N C B D A N
+D N V N C N V N
+N V D N C N V N
+N V N C D N V N
+N V N C N V D N
+B A N P N
+B N P A N
+A N V A N P D N
+A N V D A N P N
+A N V D N P A N
+A N V N P D A N
+D A N V A N P N
+D A N V N P A N
+D N V A N P A N
+N V A N P D A N
+N V D A N P A N
+A N V D N
+D A N V N
+D N V A N
+N V D A N
+N R V C B N R
+N R V C R B N
+N V R C B N R
+N V R C R B N
+A N V P N
+N V P A N
+B D A N R D A N
+A N R V C B N
+A N V C B N R
+A N V C R B N
+A N V R C B N
+N R V C B A N
+N V C B A N R
+N V C R B A N
+N V R C B A N
+D N R V C B D N
+D N V C B D N R
+D N V C R B D N
+D N V R C B D N
+D N V C N V P N
+D N V P N C N V
+N V C D N V P N
+N V C N V P D N
+N V P D N C N V
+N V P N C D N V
+A N V A N
+B N C B N C B N
+A N V C B A N
+D A N V C B D N
+D N V C B D A N
+N R V C N V N
+N R V N C N V
+N V C N R V N
+N V C N V R N
+N V N C N R V
+N V N C N V R
+N V R C N V N
+N V R N C N V
+B N P N C B N R
+B N P N C R B N
+B N R C B N P N
+R B N C B N P N
+A N R V P A N
+D N V C D N V N
+D N V C N V D N
+D N V D N C N V
+D N V N C D N V
+N V C D N V D N
+N V D N C D N V
+B N R C B N R
+B N R C R B N
+R B N C B N R
+R B N C R B N
+D A N R V P D N
+D N R V P D A N
+A N V C N V N
+A N V N C N V
+N V A N C N V
+N V C A N V N
+N V C N V A N
+N V N C A N V
+N R V C N V
+N V C N R V
+N V C N V R
+N V R C N V
+D N R V C N V
+D N V C N R V
+D N V C N V R
+D N V R C N V
+N R V C D N V
+N V C D N R V
+N V C D N V R
+N V R C D N V
+B A N C B N P N
+B A N P N C B N
+B N C B A N P N
+B N C B N P A N
+B N P A N C B N
+B N P N C B A N
+D A N V P D A N
+N V N C B N P N
+N V N P N C B N
+A N R V D A N
+A N V R D A N
+D A N R V A N
+D A N V R A N
+N R V C B N
+N V C B N R
+N V C R B N
+N V R C B N
+B D N C B N R N
+B D N R N C B N
+B N C B D N R N
+B N C B N R D N
+B N R D N C B N
+B N R N C B D N
+B N C B N R
+B N C R B N
+B N R C B N
+R B N C B N
+B A N C B N R
+B A N C R B N
+B A N R C B N
+B N C B A N R
+B N C R B A N
+B N R C B A N
+R B A N C B N
+R B N C B A N
+A N V C D N V
+D A N V C N V
+D N V C A N V
+N V C D A N V
+N V N P N
+A N V C N V
+N V C A N V
+B D N C B D N R
+B D N C R B D N
+B D N R C B D N
+R B D N C B D N
+B A N C B A N
+D N R V C B N
+D N V C B N R
+D N V C R B N
+D N V R C B N
+N R V C B D N
+N V C B D N R
+N V C R B D N
+N V R C B D N
+A N R V A N
+A N V R A N
+A N R V P N
+N R V P A N
+D N R V P N
+N R V P D N
+N R V N C B N
+N V C B N R N
+N V N C B N R
+N V N C R B N
+N V R N C B N
+D N V C N V
+N V C D N V
+A N V C B N
+N V C B A N
+B D N C B N
+B N C B D N
+D N V C B N
+N V C B D N
+B D A N C B D N
+B D N C B D A N
+D N V C B N P N
+D N V P N C B N
+N V C B D N P N
+N V C B N P D N
+N V P D N C B N
+N V P N C B D N
+B D N R D N
+B A N C B N
+B N C B A N
+D N R V D N
+D N V R D N
+B A N R A N
+A N R V D N
+A N V R D N
+D A N R V N
+D A N V R N
+D N R V A N
+D N V R A N
+N R V D A N
+N V R D A N
+B A N R D A N
+B D A N R A N
+A N V N C B N
+N V A N C B N
+N V N C B A N
+B A N R D N
+B D A N R N
+B D N R A N
+B N R D A N
+D A N P D N
+D N P D A N
+A N V C B D N
+D A N V C B N
+D N V C B A N
+N V C B D A N
+D N V D N C B N
+D N V N C B D N
+N V D N C B D N
+A N R V P D N
+D A N R V P N
+D N R V P A N
+N R V P D A N
+B D N C B N R
+B D N C R B N
+B D N R C B N
+B N C B D N R
+B N C R B D N
+B N R C B D N
+R B D N C B N
+R B N C B D N
+B D N P D N
+B D A N P D A N
+A N P D A N
+D A N P A N
+D N V P D N
+A N V P A N
+N V N C N V N
+N V C N V P N
+N V P N C N V
+D A N R V D N
+D A N V R D N
+D N R V D A N
+D N V R D A N
+D N V C D N V
+A N V P D N
+D A N V P N
+D N V P A N
+N V P D A N
+B A N P D N
+B D A N P N
+B D N P A N
+B N P D A N
+A N V A N P N
+A N V N P A N
+N V A N P A N
+B A N P A N
+B N C B N R N
+B N R N C B N
+A N V D N P D N
+D A N V D N P N
+D A N V N P D N
+D N V A N P D N
+D N V D A N P N
+D N V D N P A N
+D N V N P D A N
+N V D A N P D N
+N V D N P D A N
+D N V C N V N
+D N V N C N V
+N V C D N V N
+N V C N V D N
+N V D N C N V
+N V N C D N V
+A N V P D A N
+D A N V P A N
+A N V D A N
+D A N V A N
+D A N V D N
+D N V D A N
+B A N C B D N
+B D A N C B N
+B D N C B A N
+B N C B D A N
+N V C N V N
+N V N C N V
+D A N V D A N
+D N R V P D N
+D N V C B D N
+N V N C B N
+B D A N R D N
+B D N R D A N
+B D N C B N P N
+B D N P N C B N
+B N C B D N P N
+B N C B N P D N
+B N P D N C B N
+B N P N C B D N
+N V C B N P N
+N V P N C B N
+B A N P D A N
+B D A N P A N
+B D N C B D N
+D N V N C B N
+N V D N C B N
+N V N C B D N
+D A N V P D N
+D N V P D A N
+A N V N P N
+N V A N P N
+N V N P A N
+D N V N P N
+N V D N P N
+N V N P D N
+D A N P D A N
+B N C B N P N
+B N P N C B N
+B D A N P D N
+B D N P D A N
+A N V D N P N
+A N V N P D N
+D A N V N P N
+D N V A N P N
+D N V N P A N
+N V A N P D N
+N V D A N P N
+N V D N P A N
+N V N P D A N
+D N V D N P D N
+D N V D N P N
+D N V N P D N
+N V D N P D N
