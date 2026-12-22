@@ -1,0 +1,20 @@
+{
+  "id": 371,
+  "title": "My Favorite Instructions",
+  "content": "Reverse the supplied x86-64 verifier and recover the accepted TAS flag.",
+  "category": "Reverse",
+  "hints": [],
+  "score": 1000,
+  "type": "StaticAttachment",
+  "context": {
+    "closeTime": null,
+    "extensionsUsed": null,
+    "instanceEntry": null,
+    "url": "/api/game/22/challenges/371/attachment",
+    "fileSize": 4461
+  },
+  "limit": 0,
+  "attempts": 0,
+  "deadline": null,
+  "wrongAnswerPenalty": null
+}
